@@ -149,14 +149,14 @@
       "price": 5900.0,
       "chg_pct": 0.0,
       "rsi": 35.3,
-      "vol_ratio": 0.49,
+      "vol_ratio": 1.42,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 5900,
-        "buy_zone_high": 6077,
+        "buy_zone_low": 5800,
+        "buy_zone_high": 5974,
         "breakout_level": 9200,
-        "stoploss_level": 5634,
+        "stoploss_level": 5539,
         "target_low": 10580,
         "target_high": 11960
       },
@@ -176,11 +176,9 @@
           "date": "2026-11-19"
         }
       },
-      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,900đ",
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,800đ",
+      "candles": []
     }
   },
-  "snapshot_time": "2026-11-30T09:40:31.745449+07:00"
+  "snapshot_time": "2026-11-30T09:45:29.504765+07:00"
 }
