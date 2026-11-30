@@ -38,10 +38,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3900.0,
-      "chg_pct": -2.5,
-      "rsi": 29.4,
-      "vol_ratio": 0.37,
+      "price": 3800.0,
+      "chg_pct": -5.0,
+      "rsi": 27.8,
+      "vol_ratio": 0.38,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.1%)",
-        "1 tháng": "GIẢM ↓ (-15.2%)",
-        "3 tháng": "GIẢM ↓ (-20.4%)",
-        "9 tháng": "GIẢM ↓ (-33.9%)"
+        "1 tuần": "GIẢM ↓ (-9.5%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-22.4%)",
+        "9 tháng": "GIẢM ↓ (-35.6%)"
       },
       "swings": {
         "swing_high": {
@@ -69,13 +69,15 @@
         }
       },
       "tracked_patterns": "2 đáy quanh 4,600đ, viền cổ 5,000đ",
-      "candles": []
+      "candles": [
+        "Marubozu giảm"
+      ]
     },
     "EVS": {
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.19,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -111,7 +113,7 @@
       "price": 10100.0,
       "chg_pct": -0.49,
       "rsi": 40.0,
-      "vol_ratio": 0.56,
+      "vol_ratio": 0.54,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -144,10 +146,10 @@
       ]
     },
     "SHN": {
-      "price": 5800.0,
-      "chg_pct": -1.69,
-      "rsi": 33.3,
-      "vol_ratio": 1.07,
+      "price": 5900.0,
+      "chg_pct": 0.0,
+      "rsi": 35.3,
+      "vol_ratio": 1.08,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -159,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-6.5%)",
-        "1 tháng": "GIẢM ↓ (-20.5%)",
-        "3 tháng": "GIẢM ↓ (-13.4%)",
-        "9 tháng": "TĂNG ↑ (+56.8%)"
+        "1 tuần": "GIẢM ↓ (-4.8%)",
+        "1 tháng": "GIẢM ↓ (-19.2%)",
+        "3 tháng": "GIẢM ↓ (-11.9%)",
+        "9 tháng": "TĂNG ↑ (+59.5%)"
       },
       "swings": {
         "swing_high": {
@@ -175,8 +177,10 @@
         }
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
-      "candles": []
+      "candles": [
+        "Hammer (Búa)"
+      ]
     }
   },
-  "snapshot_time": "2026-11-30T11:25:24.559575+07:00"
+  "snapshot_time": "2026-11-30T11:30:29.526849+07:00"
 }
