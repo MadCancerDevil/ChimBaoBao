@@ -38,10 +38,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3900.0,
-      "chg_pct": -2.5,
-      "rsi": 29.4,
-      "vol_ratio": 0.4,
+      "price": 3800.0,
+      "chg_pct": -5.0,
+      "rsi": 27.8,
+      "vol_ratio": 0.39,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.1%)",
-        "1 tháng": "GIẢM ↓ (-15.2%)",
-        "3 tháng": "GIẢM ↓ (-20.4%)",
-        "9 tháng": "GIẢM ↓ (-33.9%)"
+        "1 tuần": "GIẢM ↓ (-9.5%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-22.4%)",
+        "9 tháng": "GIẢM ↓ (-35.6%)"
       },
       "swings": {
         "swing_high": {
@@ -69,13 +69,15 @@
         }
       },
       "tracked_patterns": "2 đáy quanh 4,600đ, viền cổ 5,000đ",
-      "candles": []
+      "candles": [
+        "Marubozu giảm"
+      ]
     },
     "EVS": {
       "price": 4500.0,
       "chg_pct": -2.17,
       "rsi": 22.2,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.46,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -111,7 +113,7 @@
       "price": 10000.0,
       "chg_pct": -1.48,
       "rsi": 37.5,
-      "vol_ratio": 0.69,
+      "vol_ratio": 0.67,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -148,7 +150,7 @@
       "price": 5900.0,
       "chg_pct": 0.0,
       "rsi": 35.3,
-      "vol_ratio": 0.85,
+      "vol_ratio": 0.83,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -181,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-11-30T13:40:23.905525+07:00"
+  "snapshot_time": "2026-11-30T13:45:34.668901+07:00"
 }
