@@ -74,10 +74,10 @@
       ]
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": 0.0,
-      "rsi": 25.0,
-      "vol_ratio": 0.42,
+      "price": 4500.0,
+      "chg_pct": -2.17,
+      "rsi": 22.2,
+      "vol_ratio": 0.43,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -89,10 +89,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.2%)",
-        "1 tháng": "GIẢM ↓ (-11.5%)",
-        "3 tháng": "GIẢM ↓ (-16.4%)",
-        "9 tháng": "GIẢM ↓ (-17.9%)"
+        "1 tuần": "GIẢM ↓ (-6.2%)",
+        "1 tháng": "GIẢM ↓ (-13.5%)",
+        "3 tháng": "GIẢM ↓ (-18.2%)",
+        "9 tháng": "GIẢM ↓ (-19.6%)"
       },
       "swings": {
         "swing_high": {
@@ -106,14 +106,14 @@
       },
       "tracked_patterns": "2 đáy quanh 4,700đ, viền cổ 5,300đ",
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     },
     "TTA": {
       "price": 10000.0,
       "chg_pct": -1.48,
       "rsi": 37.5,
-      "vol_ratio": 0.81,
+      "vol_ratio": 0.8,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -147,10 +147,10 @@
       ]
     },
     "SHN": {
-      "price": 5900.0,
-      "chg_pct": 0.0,
-      "rsi": 35.3,
-      "vol_ratio": 0.83,
+      "price": 6000.0,
+      "chg_pct": 1.69,
+      "rsi": 38.9,
+      "vol_ratio": 0.81,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -162,10 +162,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.8%)",
-        "1 tháng": "GIẢM ↓ (-19.2%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "TĂNG ↑ (+59.5%)"
+        "1 tuần": "GIẢM ↓ (-3.2%)",
+        "1 tháng": "GIẢM ↓ (-17.8%)",
+        "3 tháng": "GIẢM ↓ (-10.4%)",
+        "9 tháng": "TĂNG ↑ (+62.2%)"
       },
       "swings": {
         "swing_high": {
@@ -179,9 +179,9 @@
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
       "candles": [
-        "Hammer (Búa)"
+        "Doji"
       ]
     }
   },
-  "snapshot_time": "2026-11-30T14:10:26.616490+07:00"
+  "snapshot_time": "2026-11-30T14:15:30.420675+07:00"
 }
