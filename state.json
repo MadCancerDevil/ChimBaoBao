@@ -41,7 +41,7 @@
       "price": 3900.0,
       "chg_pct": -2.5,
       "rsi": 29.4,
-      "vol_ratio": 0.42,
+      "vol_ratio": 0.41,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -72,10 +72,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": 0.0,
-      "rsi": 25.0,
-      "vol_ratio": 0.27,
+      "price": 4500.0,
+      "chg_pct": -2.17,
+      "rsi": 22.2,
+      "vol_ratio": 0.29,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -87,10 +87,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.2%)",
-        "1 tháng": "GIẢM ↓ (-11.5%)",
-        "3 tháng": "GIẢM ↓ (-16.4%)",
-        "9 tháng": "GIẢM ↓ (-17.9%)"
+        "1 tuần": "GIẢM ↓ (-6.2%)",
+        "1 tháng": "GIẢM ↓ (-13.5%)",
+        "3 tháng": "GIẢM ↓ (-18.2%)",
+        "9 tháng": "GIẢM ↓ (-19.6%)"
       },
       "swings": {
         "swing_high": {
@@ -104,14 +104,14 @@
       },
       "tracked_patterns": "2 đáy quanh 4,700đ, viền cổ 5,300đ",
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     },
     "TTA": {
-      "price": 10050.0,
-      "chg_pct": -0.99,
-      "rsi": 38.7,
-      "vol_ratio": 0.72,
+      "price": 10000.0,
+      "chg_pct": -1.48,
+      "rsi": 37.5,
+      "vol_ratio": 0.71,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -123,10 +123,10 @@
         "target_high": 14560
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.4%)",
-        "1 tháng": "GIẢM ↓ (-5.6%)",
-        "3 tháng": "GIẢM ↓ (-13.7%)",
-        "9 tháng": "ĐI NGANG → (-13.0%)"
+        "1 tuần": "GIẢM ↓ (-2.9%)",
+        "1 tháng": "GIẢM ↓ (-6.1%)",
+        "3 tháng": "GIẢM ↓ (-14.2%)",
+        "9 tháng": "ĐI NGANG → (-13.4%)"
       },
       "swings": {
         "swing_high": {
@@ -148,7 +148,7 @@
       "price": 5900.0,
       "chg_pct": 0.0,
       "rsi": 35.3,
-      "vol_ratio": 0.9,
+      "vol_ratio": 0.88,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -181,5 +181,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-11-30T13:30:31.830741+07:00"
+  "snapshot_time": "2026-11-30T13:35:34.268350+07:00"
 }
