@@ -5,7 +5,7 @@
     "SHN:BUY_ZONE": "2026-11-30T09:00:34.348493+07:00",
     "SHN:CANDLE_Marubozu tăn": "2026-10-13T09:11:32.541088+07:00",
     "SHN:CANDLE_Evening Star": "2026-08-25T09:58:39.906266+07:00",
-    "SHN:CANDLE_Marubozu giả": "2026-11-02T11:00:56.452978+07:00",
+    "SHN:CANDLE_Marubozu giả": "2026-11-30T10:10:31.536463+07:00",
     "SHN:CANDLE_Hammer (Búa)": "2026-11-02T10:10:57.364721+07:00",
     "NRC:BUY_ZONE": "2026-11-05T16:00:45.848446+07:00",
     "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
@@ -38,9 +38,9 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 4000.0,
-      "chg_pct": 0.0,
-      "rsi": 31.2,
+      "price": 3900.0,
+      "chg_pct": -2.5,
+      "rsi": 29.4,
       "vol_ratio": 0.06,
       "ma_ok": false,
       "macd_ok": false,
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.8%)",
-        "1 tháng": "GIẢM ↓ (-13.0%)",
-        "3 tháng": "GIẢM ↓ (-18.4%)",
-        "9 tháng": "GIẢM ↓ (-32.2%)"
+        "1 tuần": "GIẢM ↓ (-7.1%)",
+        "1 tháng": "GIẢM ↓ (-15.2%)",
+        "3 tháng": "GIẢM ↓ (-20.4%)",
+        "9 tháng": "GIẢM ↓ (-33.9%)"
       },
       "swings": {
         "swing_high": {
@@ -70,14 +70,14 @@
       },
       "tracked_patterns": "2 đáy quanh 4,600đ, viền cổ 5,000đ",
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     },
     "EVS": {
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 0.09,
+      "vol_ratio": 0.08,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -113,7 +113,7 @@
       "price": 10150.0,
       "chg_pct": 0.0,
       "rsi": 41.4,
-      "vol_ratio": 0.04,
+      "vol_ratio": 0.69,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -146,10 +146,10 @@
       ]
     },
     "SHN": {
-      "price": 5900.0,
-      "chg_pct": 0.0,
-      "rsi": 35.3,
-      "vol_ratio": 1.43,
+      "price": 5800.0,
+      "chg_pct": -1.69,
+      "rsi": 33.3,
+      "vol_ratio": 1.64,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -161,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.8%)",
-        "1 tháng": "GIẢM ↓ (-19.2%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "TĂNG ↑ (+59.5%)"
+        "1 tuần": "GIẢM ↓ (-6.5%)",
+        "1 tháng": "GIẢM ↓ (-20.5%)",
+        "3 tháng": "GIẢM ↓ (-13.4%)",
+        "9 tháng": "TĂNG ↑ (+56.8%)"
       },
       "swings": {
         "swing_high": {
@@ -177,8 +177,10 @@
         }
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,800đ",
-      "candles": []
+      "candles": [
+        "Marubozu giảm"
+      ]
     }
   },
-  "snapshot_time": "2026-11-30T10:05:30.602630+07:00"
+  "snapshot_time": "2026-11-30T10:10:31.536506+07:00"
 }
