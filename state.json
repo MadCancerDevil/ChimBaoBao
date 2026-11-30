@@ -38,10 +38,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 4000.0,
-      "chg_pct": 0.0,
-      "rsi": 31.2,
-      "vol_ratio": 0.0,
+      "price": 3900.0,
+      "chg_pct": -2.5,
+      "rsi": 29.4,
+      "vol_ratio": 0.02,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.8%)",
-        "1 tháng": "GIẢM ↓ (-13.0%)",
-        "3 tháng": "GIẢM ↓ (-18.4%)",
-        "9 tháng": "GIẢM ↓ (-32.2%)"
+        "1 tuần": "GIẢM ↓ (-7.1%)",
+        "1 tháng": "GIẢM ↓ (-15.2%)",
+        "3 tháng": "GIẢM ↓ (-20.4%)",
+        "9 tháng": "GIẢM ↓ (-33.9%)"
       },
       "swings": {
         "swing_high": {
@@ -70,7 +70,7 @@
       },
       "tracked_patterns": "2 đáy quanh 4,600đ, viền cổ 5,000đ",
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     },
     "EVS": {
@@ -113,22 +113,22 @@
       "price": 10150.0,
       "chg_pct": 0.0,
       "rsi": 41.4,
-      "vol_ratio": 0.42,
+      "vol_ratio": 0.0,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
         "buy_zone_low": 9800,
         "buy_zone_high": 10094,
-        "breakout_level": 11250,
+        "breakout_level": 11200,
         "stoploss_level": 9359,
-        "target_low": 12937,
-        "target_high": 14625
+        "target_low": 12880,
+        "target_high": 14560
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.0%)",
+        "1 tuần": "ĐI NGANG → (-1.5%)",
         "1 tháng": "GIẢM ↓ (-4.7%)",
-        "3 tháng": "GIẢM ↓ (-13.6%)",
-        "9 tháng": "ĐI NGANG → (-11.4%)"
+        "3 tháng": "GIẢM ↓ (-12.9%)",
+        "9 tháng": "ĐI NGANG → (-12.1%)"
       },
       "swings": {
         "swing_high": {
@@ -136,12 +136,14 @@
           "date": "2026-11-19"
         },
         "swing_low": {
-          "price": 10000.0,
-          "date": "2026-11-17"
+          "price": 9850.0,
+          "date": "2026-11-26"
         }
       },
-      "tracked_patterns": "chữ nhật 41 phiên 9,800-10,850đ (nén 10.0%); 3 đỉnh quanh 10,450đ, viền cổ 9,800đ",
-      "candles": []
+      "tracked_patterns": "chữ nhật 42 phiên 9,800-10,850đ (nén 10.0%); 3 đỉnh quanh 10,450đ, viền cổ 9,800đ",
+      "candles": [
+        "Doji"
+      ]
     },
     "SHN": {
       "price": 5900.0,
@@ -178,5 +180,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-11-30T09:15:37.128283+07:00"
+  "snapshot_time": "2026-11-30T09:20:29.580547+07:00"
 }
