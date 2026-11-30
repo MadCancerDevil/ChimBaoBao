@@ -1,7 +1,7 @@
 {
   "last_update_id": 0,
   "last_alerts": {
-    "EVS:BUY_ZONE": "2026-11-30T09:00:33.733928+07:00",
+    "EVS:BUY_ZONE": "2026-11-30T13:05:34.142315+07:00",
     "SHN:BUY_ZONE": "2026-11-30T09:00:34.348493+07:00",
     "SHN:CANDLE_Marubozu tăn": "2026-10-13T09:11:32.541088+07:00",
     "SHN:CANDLE_Evening Star": "2026-08-25T09:58:39.906266+07:00",
@@ -41,7 +41,7 @@
       "price": 3800.0,
       "chg_pct": -5.0,
       "rsi": 27.8,
-      "vol_ratio": 0.38,
+      "vol_ratio": 0.37,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -77,7 +77,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.29,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -113,7 +113,7 @@
       "price": 10100.0,
       "chg_pct": -0.49,
       "rsi": 40.0,
-      "vol_ratio": 0.55,
+      "vol_ratio": 0.76,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -149,7 +149,7 @@
       "price": 5900.0,
       "chg_pct": 0.0,
       "rsi": 35.3,
-      "vol_ratio": 1.08,
+      "vol_ratio": 1.04,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-11-30T13:00:29.227813+07:00"
+  "snapshot_time": "2026-11-30T13:05:34.142947+07:00"
 }
