@@ -38,10 +38,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3800.0,
-      "chg_pct": 0.0,
-      "rsi": 23.5,
-      "vol_ratio": 1.21,
+      "price": 3900.0,
+      "chg_pct": 2.63,
+      "rsi": 27.8,
+      "vol_ratio": 1.14,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-9.5%)",
-        "1 tháng": "GIẢM ↓ (-17.4%)",
-        "3 tháng": "GIẢM ↓ (-22.4%)",
-        "9 tháng": "GIẢM ↓ (-34.5%)"
+        "1 tuần": "GIẢM ↓ (-7.1%)",
+        "1 tháng": "GIẢM ↓ (-15.2%)",
+        "3 tháng": "GIẢM ↓ (-20.4%)",
+        "9 tháng": "GIẢM ↓ (-32.8%)"
       },
       "swings": {
         "swing_high": {
@@ -69,13 +69,15 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 2.17,
-      "rsi": 25.0,
-      "vol_ratio": 0.27,
+      "price": 4600.0,
+      "chg_pct": 0.0,
+      "rsi": 14.3,
+      "vol_ratio": 0.26,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -87,10 +89,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.1%)",
-        "1 tháng": "GIẢM ↓ (-7.8%)",
-        "3 tháng": "GIẢM ↓ (-14.5%)",
-        "9 tháng": "ĐI NGANG → (-11.3%)"
+        "1 tuần": "GIẢM ↓ (-4.2%)",
+        "1 tháng": "GIẢM ↓ (-9.8%)",
+        "3 tháng": "GIẢM ↓ (-16.4%)",
+        "9 tháng": "ĐI NGANG → (-13.2%)"
       },
       "swings": {
         "swing_high": {
@@ -103,7 +105,9 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "TTA": {
       "price": 10150.0,
@@ -142,10 +146,10 @@
       ]
     },
     "SHN": {
-      "price": 6100.0,
-      "chg_pct": 3.39,
-      "rsi": 35.3,
-      "vol_ratio": 0.35,
+      "price": 6000.0,
+      "chg_pct": 1.69,
+      "rsi": 31.2,
+      "vol_ratio": 0.42,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -157,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.7%)",
-        "1 tháng": "GIẢM ↓ (-14.1%)",
-        "3 tháng": "GIẢM ↓ (-9.0%)",
-        "9 tháng": "TĂNG ↑ (+69.4%)"
+        "1 tuần": "GIẢM ↓ (-6.2%)",
+        "1 tháng": "GIẢM ↓ (-15.5%)",
+        "3 tháng": "GIẢM ↓ (-10.4%)",
+        "9 tháng": "TĂNG ↑ (+66.7%)"
       },
       "swings": {
         "swing_high": {
@@ -173,11 +177,8 @@
         }
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
-      "candles": [
-        "Bullish Engulfing (Nhấn chìm tăng)",
-        "Marubozu tăng"
-      ]
+      "candles": []
     }
   },
-  "snapshot_time": "2026-12-01T10:30:44.865814+07:00"
+  "snapshot_time": "2026-12-01T10:35:43.377879+07:00"
 }
