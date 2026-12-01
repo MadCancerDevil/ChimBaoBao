@@ -41,7 +41,7 @@
       "price": 4000.0,
       "chg_pct": 5.26,
       "rsi": 31.6,
-      "vol_ratio": 1.55,
+      "vol_ratio": 1.44,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -75,7 +75,7 @@
       "price": 4700.0,
       "chg_pct": 2.17,
       "rsi": 25.0,
-      "vol_ratio": 0.32,
+      "vol_ratio": 0.3,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -142,10 +142,10 @@
       ]
     },
     "SHN": {
-      "price": 5900.0,
-      "chg_pct": 0.0,
-      "rsi": 26.7,
-      "vol_ratio": 0.07,
+      "price": 6100.0,
+      "chg_pct": 3.39,
+      "rsi": 35.3,
+      "vol_ratio": 0.42,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -157,10 +157,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.8%)",
-        "1 tháng": "GIẢM ↓ (-16.9%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "TĂNG ↑ (+63.9%)"
+        "1 tuần": "GIẢM ↓ (-4.7%)",
+        "1 tháng": "GIẢM ↓ (-14.1%)",
+        "3 tháng": "GIẢM ↓ (-9.0%)",
+        "9 tháng": "TĂNG ↑ (+69.4%)"
       },
       "swings": {
         "swing_high": {
@@ -174,9 +174,10 @@
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
       "candles": [
-        "Doji"
+        "Bullish Engulfing (Nhấn chìm tăng)",
+        "Marubozu tăng"
       ]
     }
   },
-  "snapshot_time": "2026-12-01T10:10:28.822053+07:00"
+  "snapshot_time": "2026-12-01T10:15:31.738094+07:00"
 }
