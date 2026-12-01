@@ -41,7 +41,7 @@
       "price": 3900.0,
       "chg_pct": 2.63,
       "rsi": 27.8,
-      "vol_ratio": 0.28,
+      "vol_ratio": 1.7,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -148,8 +148,8 @@
     "SHN": {
       "price": 5900.0,
       "chg_pct": 0.0,
-      "rsi": 35.3,
-      "vol_ratio": 0.77,
+      "rsi": 26.7,
+      "vol_ratio": 0.01,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -161,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.8%)",
-        "1 tháng": "GIẢM ↓ (-19.2%)",
+        "1 tuần": "GIẢM ↓ (-7.8%)",
+        "1 tháng": "GIẢM ↓ (-16.9%)",
         "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "TĂNG ↑ (+59.5%)"
+        "9 tháng": "TĂNG ↑ (+63.9%)"
       },
       "swings": {
         "swing_high": {
@@ -178,9 +178,9 @@
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
       "candles": [
-        "Hammer (Búa)"
+        "Doji"
       ]
     }
   },
-  "snapshot_time": "2026-12-01T09:20:36.191641+07:00"
+  "snapshot_time": "2026-12-01T09:30:28.992756+07:00"
 }
