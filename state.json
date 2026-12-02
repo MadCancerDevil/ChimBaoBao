@@ -77,7 +77,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 14.3,
-      "vol_ratio": 0.26,
+      "vol_ratio": 0.24,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -146,10 +146,10 @@
       ]
     },
     "SHN": {
-      "price": 5800.0,
-      "chg_pct": -3.33,
-      "rsi": 23.5,
-      "vol_ratio": 2.03,
+      "price": 5900.0,
+      "chg_pct": -1.67,
+      "rsi": 25.0,
+      "vol_ratio": 1.95,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -161,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.9%)",
-        "1 tháng": "GIẢM ↓ (-13.4%)",
-        "3 tháng": "ĐI NGANG → (-7.9%)",
-        "9 tháng": "TĂNG ↑ (+65.7%)"
+        "1 tuần": "GIẢM ↓ (-6.3%)",
+        "1 tháng": "GIẢM ↓ (-11.9%)",
+        "3 tháng": "ĐI NGANG → (-6.3%)",
+        "9 tháng": "TĂNG ↑ (+68.6%)"
       },
       "swings": {
         "swing_high": {
@@ -177,10 +177,8 @@
         }
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
-      "candles": [
-        "Bearish Engulfing (Nhấn chìm giảm)"
-      ]
+      "candles": []
     }
   },
-  "snapshot_time": "2026-12-02T10:25:59.678345+07:00"
+  "snapshot_time": "2026-12-02T10:30:56.930343+07:00"
 }
