@@ -39,9 +39,9 @@
   "snapshot": {
     "NRC": {
       "price": 3900.0,
-      "chg_pct": 2.63,
-      "rsi": 27.8,
-      "vol_ratio": 0.56,
+      "chg_pct": 0.0,
+      "rsi": 29.4,
+      "vol_ratio": 0.0,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,9 +53,9 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.1%)",
+        "1 tuần": "GIẢM ↓ (-4.9%)",
         "1 tháng": "GIẢM ↓ (-15.2%)",
-        "3 tháng": "GIẢM ↓ (-20.4%)",
+        "3 tháng": "GIẢM ↓ (-18.8%)",
         "9 tháng": "GIẢM ↓ (-32.8%)"
       },
       "swings": {
@@ -77,7 +77,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 14.3,
-      "vol_ratio": 0.01,
+      "vol_ratio": 0.19,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -147,7 +147,7 @@
       "price": 6000.0,
       "chg_pct": 0.0,
       "rsi": 26.7,
-      "vol_ratio": 0.02,
+      "vol_ratio": 0.12,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -180,5 +180,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-02T09:00:59.207387+07:00"
+  "snapshot_time": "2026-12-02T09:05:56.530840+07:00"
 }
