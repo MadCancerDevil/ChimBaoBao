@@ -77,7 +77,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 14.3,
-      "vol_ratio": 0.19,
+      "vol_ratio": 0.21,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -180,5 +180,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-02T09:05:56.530840+07:00"
+  "snapshot_time": "2026-12-02T09:11:04.255227+07:00"
 }
