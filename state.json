@@ -41,7 +41,7 @@
       "price": 3800.0,
       "chg_pct": -2.56,
       "rsi": 27.8,
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.52,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -72,10 +72,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4400.0,
-      "chg_pct": -4.35,
-      "rsi": 11.1,
-      "vol_ratio": 0.89,
+      "price": 4500.0,
+      "chg_pct": -2.17,
+      "rsi": 12.5,
+      "vol_ratio": 0.99,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -87,10 +87,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-6.4%)",
-        "1 tháng": "GIẢM ↓ (-10.2%)",
-        "3 tháng": "GIẢM ↓ (-18.5%)",
-        "9 tháng": "GIẢM ↓ (-15.4%)"
+        "1 tuần": "GIẢM ↓ (-4.3%)",
+        "1 tháng": "GIẢM ↓ (-8.2%)",
+        "3 tháng": "GIẢM ↓ (-16.7%)",
+        "9 tháng": "ĐI NGANG → (-13.5%)"
       },
       "swings": {
         "swing_high": {
@@ -103,15 +103,13 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "candles": []
     },
     "TTA": {
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 23.1,
-      "vol_ratio": 0.46,
+      "vol_ratio": 0.45,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -144,10 +142,10 @@
       ]
     },
     "SHN": {
-      "price": 5900.0,
-      "chg_pct": -1.67,
-      "rsi": 25.0,
-      "vol_ratio": 1.12,
+      "price": 5800.0,
+      "chg_pct": -3.33,
+      "rsi": 23.5,
+      "vol_ratio": 1.27,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -159,10 +157,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-6.3%)",
-        "1 tháng": "GIẢM ↓ (-11.9%)",
-        "3 tháng": "ĐI NGANG → (-6.3%)",
-        "9 tháng": "TĂNG ↑ (+68.6%)"
+        "1 tuần": "GIẢM ↓ (-7.9%)",
+        "1 tháng": "GIẢM ↓ (-13.4%)",
+        "3 tháng": "ĐI NGANG → (-7.9%)",
+        "9 tháng": "TĂNG ↑ (+65.7%)"
       },
       "swings": {
         "swing_high": {
@@ -175,8 +173,10 @@
         }
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,700đ",
-      "candles": []
+      "candles": [
+        "Bearish Engulfing (Nhấn chìm giảm)"
+      ]
     }
   },
-  "snapshot_time": "2026-12-02T13:56:34.009310+07:00"
+  "snapshot_time": "2026-12-02T14:01:28.249532+07:00"
 }
