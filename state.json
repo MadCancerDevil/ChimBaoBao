@@ -18,7 +18,7 @@
     "TTA:BUY_ZONE": "2026-12-02T09:16:01.409845+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
-    "TTA:CANDLE_Marubozu tăn": "2026-10-19T13:31:16.951959+07:00",
+    "TTA:CANDLE_Marubozu tăn": "2026-12-02T10:55:59.545158+07:00",
     "EVS:VOL_SPIKE": "2026-10-06T13:31:46.964427+07:00",
     "EVS:CANDLE_Three White ": "2026-10-06T14:31:38.131961+07:00",
     "EVS:CHART_BOTTOM_BREAK": "2026-10-06T13:31:47.445751+07:00",
@@ -38,9 +38,9 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3800.0,
-      "chg_pct": -2.56,
-      "rsi": 27.8,
+      "price": 3900.0,
+      "chg_pct": 0.0,
+      "rsi": 29.4,
       "vol_ratio": 0.81,
       "ma_ok": false,
       "macd_ok": false,
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.3%)",
-        "1 tháng": "GIẢM ↓ (-17.4%)",
-        "3 tháng": "GIẢM ↓ (-20.8%)",
-        "9 tháng": "GIẢM ↓ (-34.5%)"
+        "1 tuần": "GIẢM ↓ (-4.9%)",
+        "1 tháng": "GIẢM ↓ (-15.2%)",
+        "3 tháng": "GIẢM ↓ (-18.8%)",
+        "9 tháng": "GIẢM ↓ (-32.8%)"
       },
       "swings": {
         "swing_high": {
@@ -70,14 +70,14 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Marubozu giảm"
+        "Doji"
       ]
     },
     "EVS": {
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 14.3,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.19,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -110,9 +110,9 @@
       ]
     },
     "TTA": {
-      "price": 10000.0,
-      "chg_pct": -0.99,
-      "rsi": 20.0,
+      "price": 10100.0,
+      "chg_pct": 0.0,
+      "rsi": 23.1,
       "vol_ratio": 0.02,
       "ma_ok": false,
       "macd_ok": false,
@@ -125,10 +125,10 @@
         "target_high": 14365
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-2.0%)",
-        "1 tháng": "GIẢM ↓ (-4.8%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "ĐI NGANG → (-10.7%)"
+        "1 tuần": "ĐI NGANG → (-1.0%)",
+        "1 tháng": "ĐI NGANG → (-3.8%)",
+        "3 tháng": "GIẢM ↓ (-11.0%)",
+        "9 tháng": "ĐI NGANG → (-9.8%)"
       },
       "swings": {
         "swing_high": {
@@ -142,14 +142,14 @@
       },
       "tracked_patterns": "chữ nhật 44 phiên 9,800-10,850đ (nén 10.0%); 3 đáy quanh 9,850đ, viền cổ 10,600đ",
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     },
     "SHN": {
       "price": 5900.0,
       "chg_pct": -1.67,
       "rsi": 25.0,
-      "vol_ratio": 1.7,
+      "vol_ratio": 1.78,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -180,5 +180,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-02T10:51:05.861064+07:00"
+  "snapshot_time": "2026-12-02T10:55:59.545502+07:00"
 }
