@@ -10,11 +10,11 @@
     "NRC:BUY_ZONE": "2026-12-03T09:41:02.305591+07:00",
     "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-11-02T09:25:55.397758+07:00",
-    "EVS:CANDLE_Marubozu tăn": "2026-10-06T09:31:04.033837+07:00",
-    "EVS:CANDLE_Bullish Engu": "2026-09-17T14:14:03.530297+07:00",
+    "EVS:CANDLE_Marubozu tăn": "2026-12-03T10:25:59.691992+07:00",
+    "EVS:CANDLE_Bullish Engu": "2026-12-03T10:25:59.107340+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
-    "EVS:MACD_CROSS": "2026-10-19T09:26:13.617557+07:00",
+    "EVS:MACD_CROSS": "2026-12-03T10:25:58.531369+07:00",
     "TTA:BUY_ZONE": "2026-12-03T09:15:56.485770+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
@@ -38,10 +38,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3800.0,
-      "chg_pct": -2.56,
-      "rsi": 23.5,
-      "vol_ratio": 0.26,
+      "price": 3900.0,
+      "chg_pct": 0.0,
+      "rsi": 25.0,
+      "vol_ratio": 0.24,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-5.0%)",
-        "1 tháng": "GIẢM ↓ (-15.6%)",
-        "3 tháng": "GIẢM ↓ (-20.8%)",
-        "9 tháng": "GIẢM ↓ (-34.5%)"
+        "1 tuần": "GIẢM ↓ (-2.5%)",
+        "1 tháng": "GIẢM ↓ (-13.3%)",
+        "3 tháng": "GIẢM ↓ (-18.8%)",
+        "9 tháng": "GIẢM ↓ (-32.8%)"
       },
       "swings": {
         "swing_high": {
@@ -70,16 +70,16 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Marubozu giảm"
+        "Doji"
       ]
     },
     "EVS": {
-      "price": 4500.0,
-      "chg_pct": 0.0,
-      "rsi": 12.5,
-      "vol_ratio": 0.34,
+      "price": 4900.0,
+      "chg_pct": 8.89,
+      "rsi": 41.7,
+      "vol_ratio": 2.89,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 4400,
         "buy_zone_high": 4532,
@@ -89,15 +89,15 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.2%)",
-        "1 tháng": "GIẢM ↓ (-8.2%)",
-        "3 tháng": "GIẢM ↓ (-15.1%)",
-        "9 tháng": "GIẢM ↓ (-15.1%)"
+        "1 tuần": "TĂNG ↑ (+6.5%)",
+        "1 tháng": "ĐI NGANG → (+0.0%)",
+        "3 tháng": "ĐI NGANG → (-7.5%)",
+        "9 tháng": "ĐI NGANG → (-7.5%)"
       },
       "swings": {
         "swing_high": {
-          "price": 4700.0,
-          "date": "2026-12-01"
+          "price": 4900.0,
+          "date": "2026-11-25"
         },
         "swing_low": {
           "price": 4500.0,
@@ -106,7 +106,8 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Doji"
+        "Bullish Engulfing (Nhấn chìm tăng)",
+        "Marubozu tăng"
       ]
     },
     "TTA": {
@@ -149,7 +150,7 @@
       "price": 5700.0,
       "chg_pct": 0.0,
       "rsi": 22.2,
-      "vol_ratio": 1.81,
+      "vol_ratio": 1.7,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-03T10:20:55.500279+07:00"
+  "snapshot_time": "2026-12-03T10:25:59.692652+07:00"
 }
