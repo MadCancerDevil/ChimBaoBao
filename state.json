@@ -41,7 +41,7 @@
       "price": 3800.0,
       "chg_pct": -2.56,
       "rsi": 23.5,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.31,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -77,7 +77,7 @@
       "price": 4500.0,
       "chg_pct": 0.0,
       "rsi": 12.5,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.18,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -110,10 +110,10 @@
       ]
     },
     "TTA": {
-      "price": 10150.0,
-      "chg_pct": 0.5,
-      "rsi": 28.6,
-      "vol_ratio": 0.02,
+      "price": 10050.0,
+      "chg_pct": -0.5,
+      "rsi": 21.4,
+      "vol_ratio": 0.1,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -125,10 +125,10 @@
         "target_high": 14365
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-1.5%)",
-        "3 tháng": "GIẢM ↓ (-9.8%)",
-        "9 tháng": "ĐI NGANG → (-9.4%)"
+        "1 tuần": "ĐI NGANG → (-1.0%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
+        "3 tháng": "GIẢM ↓ (-10.7%)",
+        "9 tháng": "ĐI NGANG → (-10.3%)"
       },
       "swings": {
         "swing_high": {
@@ -142,14 +142,14 @@
       },
       "tracked_patterns": "chữ nhật 45 phiên 9,800-10,850đ (nén 10.0%); 3 đáy quanh 9,850đ, viền cổ 10,600đ",
       "candles": [
-        "Marubozu tăng"
+        "Doji"
       ]
     },
     "SHN": {
       "price": 5700.0,
       "chg_pct": 0.0,
       "rsi": 22.2,
-      "vol_ratio": 2.61,
+      "vol_ratio": 2.39,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-03T09:55:58.595815+07:00"
+  "snapshot_time": "2026-12-03T10:00:57.368471+07:00"
 }
