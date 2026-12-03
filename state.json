@@ -40,8 +40,8 @@
     "NRC": {
       "price": 3900.0,
       "chg_pct": 0.0,
-      "rsi": 29.4,
-      "vol_ratio": 0.72,
+      "rsi": 25.0,
+      "vol_ratio": 0.0,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -53,15 +53,15 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-4.9%)",
-        "1 tháng": "GIẢM ↓ (-15.2%)",
+        "1 tuần": "GIẢM ↓ (-2.5%)",
+        "1 tháng": "GIẢM ↓ (-13.3%)",
         "3 tháng": "GIẢM ↓ (-18.8%)",
         "9 tháng": "GIẢM ↓ (-32.8%)"
       },
       "swings": {
         "swing_high": {
-          "price": 5000.0,
-          "date": "2026-11-18"
+          "price": 4000.0,
+          "date": "2026-12-01"
         },
         "swing_low": {
           "price": 3700.0,
@@ -180,5 +180,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-03T06:56:06.764022+07:00"
+  "snapshot_time": "2026-12-03T09:00:59.230404+07:00"
 }
