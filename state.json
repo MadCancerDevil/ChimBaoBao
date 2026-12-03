@@ -38,9 +38,9 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3900.0,
-      "chg_pct": 0.0,
-      "rsi": 25.0,
+      "price": 3800.0,
+      "chg_pct": -2.56,
+      "rsi": 23.5,
       "vol_ratio": 0.11,
       "ma_ok": false,
       "macd_ok": false,
@@ -53,10 +53,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.5%)",
-        "1 tháng": "GIẢM ↓ (-13.3%)",
-        "3 tháng": "GIẢM ↓ (-18.8%)",
-        "9 tháng": "GIẢM ↓ (-32.8%)"
+        "1 tuần": "GIẢM ↓ (-5.0%)",
+        "1 tháng": "GIẢM ↓ (-15.6%)",
+        "3 tháng": "GIẢM ↓ (-20.8%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -69,15 +69,13 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "EVS": {
       "price": 4700.0,
       "chg_pct": 4.44,
       "rsi": 30.0,
-      "vol_ratio": 2.01,
+      "vol_ratio": 1.96,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -110,9 +108,9 @@
       ]
     },
     "TTA": {
-      "price": 10000.0,
-      "chg_pct": -0.99,
-      "rsi": 20.0,
+      "price": 10050.0,
+      "chg_pct": -0.5,
+      "rsi": 21.4,
       "vol_ratio": 0.04,
       "ma_ok": false,
       "macd_ok": false,
@@ -125,10 +123,10 @@
         "target_high": 14365
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.5%)",
-        "1 tháng": "ĐI NGANG → (-2.9%)",
-        "3 tháng": "GIẢM ↓ (-11.1%)",
-        "9 tháng": "ĐI NGANG → (-10.7%)"
+        "1 tuần": "ĐI NGANG → (-1.0%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
+        "3 tháng": "GIẢM ↓ (-10.7%)",
+        "9 tháng": "ĐI NGANG → (-10.3%)"
       },
       "swings": {
         "swing_high": {
@@ -141,13 +139,15 @@
         }
       },
       "tracked_patterns": "chữ nhật 45 phiên 9,800-10,850đ (nén 10.0%); 3 đáy quanh 9,850đ, viền cổ 10,600đ",
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "SHN": {
       "price": 5600.0,
       "chg_pct": -1.75,
       "rsi": 21.1,
-      "vol_ratio": 1.61,
+      "vol_ratio": 1.6,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -178,5 +178,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-03T14:00:55.414909+07:00"
+  "snapshot_time": "2026-12-03T14:05:55.790148+07:00"
 }
