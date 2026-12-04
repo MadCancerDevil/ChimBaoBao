@@ -15,7 +15,7 @@
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
     "EVS:MACD_CROSS": "2026-12-04T13:15:56.700960+07:00",
-    "TTA:BUY_ZONE": "2026-12-04T10:35:54.764715+07:00",
+    "TTA:BUY_ZONE": "2026-12-04T14:40:58.325523+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
     "TTA:CANDLE_Marubozu tăn": "2026-12-03T06:56:05.814621+07:00",
@@ -78,7 +78,7 @@
       "price": 4800.0,
       "chg_pct": 2.13,
       "rsi": 40.0,
-      "vol_ratio": 0.73,
+      "vol_ratio": 0.72,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -112,7 +112,7 @@
       "price": 10050.0,
       "chg_pct": -0.5,
       "rsi": 23.1,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.17,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -146,7 +146,7 @@
       "price": 5300.0,
       "chg_pct": -1.85,
       "rsi": 19.0,
-      "vol_ratio": 2.76,
+      "vol_ratio": 2.71,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -177,5 +177,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-04T14:35:49.781592+07:00"
+  "snapshot_time": "2026-12-04T14:40:58.325964+07:00"
 }
