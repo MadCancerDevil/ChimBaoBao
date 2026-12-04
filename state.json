@@ -39,10 +39,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3700.0,
-      "chg_pct": 0.0,
-      "rsi": 23.5,
-      "vol_ratio": 0.29,
+      "price": 3800.0,
+      "chg_pct": 2.7,
+      "rsi": 27.8,
+      "vol_ratio": 0.3,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -54,10 +54,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.5%)",
-        "1 tháng": "GIẢM ↓ (-19.6%)",
-        "3 tháng": "GIẢM ↓ (-21.3%)",
-        "9 tháng": "GIẢM ↓ (-36.2%)"
+        "1 tuần": "GIẢM ↓ (-5.0%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-19.1%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -70,13 +70,15 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 0.0,
-      "rsi": 33.3,
-      "vol_ratio": 0.78,
+      "price": 4800.0,
+      "chg_pct": 2.13,
+      "rsi": 40.0,
+      "vol_ratio": 0.76,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -88,10 +90,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+2.2%)",
-        "1 tháng": "GIẢM ↓ (-7.8%)",
-        "3 tháng": "GIẢM ↓ (-9.6%)",
-        "9 tháng": "ĐI NGANG → (-13.0%)"
+        "1 tuần": "TĂNG ↑ (+4.3%)",
+        "1 tháng": "GIẢM ↓ (-5.9%)",
+        "3 tháng": "ĐI NGANG → (-7.7%)",
+        "9 tháng": "ĐI NGANG → (-11.1%)"
       },
       "swings": {
         "swing_high": {
@@ -104,15 +106,13 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "TTA": {
       "price": 10050.0,
       "chg_pct": -0.5,
       "rsi": 23.1,
-      "vol_ratio": 0.19,
+      "vol_ratio": 0.18,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -146,7 +146,7 @@
       "price": 5300.0,
       "chg_pct": -1.85,
       "rsi": 19.0,
-      "vol_ratio": 2.59,
+      "vol_ratio": 2.8,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -177,5 +177,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-04T14:20:55.391206+07:00"
+  "snapshot_time": "2026-12-04T14:25:53.419451+07:00"
 }
