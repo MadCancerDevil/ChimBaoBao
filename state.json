@@ -6,7 +6,7 @@
     "SHN:CANDLE_Marubozu tăn": "2026-12-04T09:51:00.697846+07:00",
     "SHN:CANDLE_Evening Star": "2026-08-25T09:58:39.906266+07:00",
     "SHN:CANDLE_Marubozu giả": "2026-11-30T10:10:31.536463+07:00",
-    "SHN:CANDLE_Hammer (Búa)": "2026-12-01T09:00:30.190520+07:00",
+    "SHN:CANDLE_Hammer (Búa)": "2026-12-04T10:55:58.545389+07:00",
     "NRC:BUY_ZONE": "2026-12-04T09:00:56.617736+07:00",
     "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-12-04T09:20:58.285796+07:00",
@@ -42,7 +42,7 @@
       "price": 3800.0,
       "chg_pct": 2.7,
       "rsi": 27.8,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.19,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -78,7 +78,7 @@
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 33.3,
-      "vol_ratio": 0.65,
+      "vol_ratio": 0.62,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -114,7 +114,7 @@
       "price": 10000.0,
       "chg_pct": -0.99,
       "rsi": 21.4,
-      "vol_ratio": 0.08,
+      "vol_ratio": 0.07,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -148,10 +148,10 @@
       ]
     },
     "SHN": {
-      "price": 5200.0,
-      "chg_pct": -3.7,
-      "rsi": 18.2,
-      "vol_ratio": 1.9,
+      "price": 5500.0,
+      "chg_pct": 1.85,
+      "rsi": 23.8,
+      "vol_ratio": 1.82,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-11.9%)",
-        "1 tháng": "GIẢM ↓ (-25.7%)",
-        "3 tháng": "GIẢM ↓ (-14.8%)",
-        "9 tháng": "TĂNG ↑ (+48.6%)"
+        "1 tuần": "GIẢM ↓ (-6.8%)",
+        "1 tháng": "GIẢM ↓ (-21.4%)",
+        "3 tháng": "GIẢM ↓ (-9.8%)",
+        "9 tháng": "TĂNG ↑ (+57.1%)"
       },
       "swings": {
         "swing_high": {
@@ -180,9 +180,9 @@
       },
       "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,200đ",
       "candles": [
-        "Three Black Crows (3 con quạ)"
+        "Hammer (Búa)"
       ]
     }
   },
-  "snapshot_time": "2026-12-04T10:50:56.155799+07:00"
+  "snapshot_time": "2026-12-04T10:55:58.545434+07:00"
 }
