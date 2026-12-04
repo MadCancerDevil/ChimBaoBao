@@ -34,14 +34,15 @@
     "TTA:MACD_CROSS": "2026-11-13T16:09:17.762758+07:00",
     "NRC:CANDLE_Hammer (Búa)": "2026-10-20T14:31:11.497426+07:00",
     "NRC:VOL_SPIKE": "2026-11-20T16:44:17.122727+07:00",
-    "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00"
+    "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00",
+    "SHN:CANDLE_Three Black ": "2026-12-04T10:50:56.155752+07:00"
   },
   "snapshot": {
     "NRC": {
       "price": 3800.0,
       "chg_pct": 2.7,
       "rsi": 27.8,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.2,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -77,7 +78,7 @@
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 33.3,
-      "vol_ratio": 0.68,
+      "vol_ratio": 0.65,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -113,7 +114,7 @@
       "price": 10000.0,
       "chg_pct": -0.99,
       "rsi": 21.4,
-      "vol_ratio": 0.03,
+      "vol_ratio": 0.08,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -147,25 +148,25 @@
       ]
     },
     "SHN": {
-      "price": 5300.0,
-      "chg_pct": -1.85,
-      "rsi": 19.0,
-      "vol_ratio": 1.58,
+      "price": 5200.0,
+      "chg_pct": -3.7,
+      "rsi": 18.2,
+      "vol_ratio": 1.9,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 5300,
-        "buy_zone_high": 5459,
+        "buy_zone_low": 5200,
+        "buy_zone_high": 5356,
         "breakout_level": 9200,
-        "stoploss_level": 5062,
+        "stoploss_level": 4966,
         "target_low": 10580,
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-10.2%)",
-        "1 tháng": "GIẢM ↓ (-24.3%)",
-        "3 tháng": "GIẢM ↓ (-13.1%)",
-        "9 tháng": "TĂNG ↑ (+51.4%)"
+        "1 tuần": "GIẢM ↓ (-11.9%)",
+        "1 tháng": "GIẢM ↓ (-25.7%)",
+        "3 tháng": "GIẢM ↓ (-14.8%)",
+        "9 tháng": "TĂNG ↑ (+48.6%)"
       },
       "swings": {
         "swing_high": {
@@ -177,9 +178,11 @@
           "date": "2026-11-30"
         }
       },
-      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,300đ",
-      "candles": []
+      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,200đ",
+      "candles": [
+        "Three Black Crows (3 con quạ)"
+      ]
     }
   },
-  "snapshot_time": "2026-12-04T10:45:56.427368+07:00"
+  "snapshot_time": "2026-12-04T10:50:56.155799+07:00"
 }
