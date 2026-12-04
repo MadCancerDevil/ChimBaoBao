@@ -14,7 +14,7 @@
     "EVS:CANDLE_Bullish Engu": "2026-12-04T09:00:57.306734+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
-    "EVS:MACD_CROSS": "2026-12-04T09:05:58.559456+07:00",
+    "EVS:MACD_CROSS": "2026-12-04T13:15:56.700960+07:00",
     "TTA:BUY_ZONE": "2026-12-04T10:35:54.764715+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
@@ -42,7 +42,7 @@
       "price": 3800.0,
       "chg_pct": 2.7,
       "rsi": 27.8,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.14,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -75,12 +75,12 @@
       ]
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": -2.13,
-      "rsi": 30.0,
-      "vol_ratio": 0.49,
+      "price": 4700.0,
+      "chg_pct": 0.0,
+      "rsi": 33.3,
+      "vol_ratio": 0.63,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 4400,
         "buy_zone_high": 4532,
@@ -90,10 +90,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-9.8%)",
-        "3 tháng": "GIẢM ↓ (-11.5%)",
-        "9 tháng": "ĐI NGANG → (-14.8%)"
+        "1 tuần": "TĂNG ↑ (+2.2%)",
+        "1 tháng": "GIẢM ↓ (-7.8%)",
+        "3 tháng": "GIẢM ↓ (-9.6%)",
+        "9 tháng": "ĐI NGANG → (-13.0%)"
       },
       "swings": {
         "swing_high": {
@@ -106,7 +106,9 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "TTA": {
       "price": 10000.0,
@@ -148,7 +150,7 @@
       "price": 5400.0,
       "chg_pct": 0.0,
       "rsi": 20.0,
-      "vol_ratio": 1.46,
+      "vol_ratio": 1.42,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -181,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-04T13:10:55.331983+07:00"
+  "snapshot_time": "2026-12-04T13:15:56.701537+07:00"
 }
