@@ -39,10 +39,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3700.0,
-      "chg_pct": 0.0,
-      "rsi": 23.5,
-      "vol_ratio": 0.25,
+      "price": 3800.0,
+      "chg_pct": 2.7,
+      "rsi": 27.8,
+      "vol_ratio": 0.31,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -54,10 +54,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-7.5%)",
-        "1 tháng": "GIẢM ↓ (-19.6%)",
-        "3 tháng": "GIẢM ↓ (-21.3%)",
-        "9 tháng": "GIẢM ↓ (-36.2%)"
+        "1 tuần": "GIẢM ↓ (-5.0%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-19.1%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -70,13 +70,15 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "EVS": {
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 33.3,
-      "vol_ratio": 0.56,
+      "vol_ratio": 0.55,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -148,14 +150,14 @@
       "price": 5100.0,
       "chg_pct": -5.56,
       "rsi": 17.4,
-      "vol_ratio": 2.01,
+      "vol_ratio": 2.3,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 5100,
-        "buy_zone_high": 5253,
+        "buy_zone_low": 5000,
+        "buy_zone_high": 5150,
         "breakout_level": 9200,
-        "stoploss_level": 4870,
+        "stoploss_level": 4775,
         "target_low": 10580,
         "target_high": 11960
       },
@@ -175,11 +177,11 @@
           "date": "2026-11-30"
         }
       },
-      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,100đ",
+      "tracked_patterns": "3 đỉnh quanh 6,600đ, viền cổ 5,000đ",
       "candles": [
         "Three Black Crows (3 con quạ)"
       ]
     }
   },
-  "snapshot_time": "2026-12-04T13:35:55.937244+07:00"
+  "snapshot_time": "2026-12-04T13:40:53.534278+07:00"
 }
