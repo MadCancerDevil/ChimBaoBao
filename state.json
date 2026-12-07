@@ -14,7 +14,7 @@
     "EVS:CANDLE_Bullish Engu": "2026-12-07T09:40:58.505194+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
-    "EVS:MACD_CROSS": "2026-12-07T09:20:59.091953+07:00",
+    "EVS:MACD_CROSS": "2026-12-07T13:21:04.019459+07:00",
     "TTA:BUY_ZONE": "2026-12-07T13:05:56.608930+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
@@ -39,10 +39,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3700.0,
-      "chg_pct": -2.63,
-      "rsi": 17.6,
-      "vol_ratio": 0.3,
+      "price": 3800.0,
+      "chg_pct": 0.0,
+      "rsi": 18.8,
+      "vol_ratio": 0.29,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -54,10 +54,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.6%)",
-        "1 tháng": "GIẢM ↓ (-17.8%)",
-        "3 tháng": "GIẢM ↓ (-21.3%)",
-        "9 tháng": "GIẢM ↓ (-36.2%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "GIẢM ↓ (-15.6%)",
+        "3 tháng": "GIẢM ↓ (-19.1%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -71,14 +71,14 @@
       },
       "tracked_patterns": "2 đáy quanh 3,700đ, viền cổ 4,100đ",
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     },
     "EVS": {
       "price": 4800.0,
       "chg_pct": 4.35,
       "rsi": 45.5,
-      "vol_ratio": 2.27,
+      "vol_ratio": 2.21,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -141,7 +141,7 @@
           "date": "2026-12-01"
         }
       },
-      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,992-10,242đ",
+      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,993-10,242đ",
       "candles": [
         "Doji"
       ]
@@ -183,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-07T13:16:02.225245+07:00"
+  "snapshot_time": "2026-12-07T13:21:04.019954+07:00"
 }
