@@ -42,7 +42,7 @@
       "price": 3800.0,
       "chg_pct": 0.0,
       "rsi": 18.8,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.28,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -78,7 +78,7 @@
       "price": 4800.0,
       "chg_pct": 4.35,
       "rsi": 45.5,
-      "vol_ratio": 2.96,
+      "vol_ratio": 2.84,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -141,7 +141,7 @@
           "date": "2026-12-01"
         }
       },
-      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,992-10,242đ",
+      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,993-10,242đ",
       "candles": [
         "Marubozu tăng"
       ]
@@ -184,5 +184,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-07T10:50:58.648678+07:00"
+  "snapshot_time": "2026-12-07T10:55:52.528651+07:00"
 }
