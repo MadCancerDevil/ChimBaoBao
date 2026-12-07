@@ -14,11 +14,11 @@
     "EVS:CANDLE_Bullish Engu": "2026-12-04T09:00:57.306734+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
-    "EVS:MACD_CROSS": "2026-12-04T13:15:56.700960+07:00",
+    "EVS:MACD_CROSS": "2026-12-07T09:20:59.091953+07:00",
     "TTA:BUY_ZONE": "2026-12-04T14:40:58.325523+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
-    "TTA:CANDLE_Marubozu tăn": "2026-12-03T06:56:05.814621+07:00",
+    "TTA:CANDLE_Marubozu tăn": "2026-12-07T09:21:00.304295+07:00",
     "EVS:VOL_SPIKE": "2026-10-06T13:31:46.964427+07:00",
     "EVS:CANDLE_Three White ": "2026-10-06T14:31:38.131961+07:00",
     "EVS:CHART_BOTTOM_BREAK": "2026-10-06T13:31:47.445751+07:00",
@@ -31,7 +31,7 @@
     "SHN:CANDLE_Bearish Engu": "2026-12-03T06:56:06.763983+07:00",
     "TTA:CANDLE_Marubozu giả": "2026-10-09T11:01:35.468776+07:00",
     "TTA:CHART_RECT_DN": "2026-10-09T13:36:34.329850+07:00",
-    "TTA:MACD_CROSS": "2026-11-13T16:09:17.762758+07:00",
+    "TTA:MACD_CROSS": "2026-12-07T09:20:59.711881+07:00",
     "NRC:CANDLE_Hammer (Búa)": "2026-10-20T14:31:11.497426+07:00",
     "NRC:VOL_SPIKE": "2026-11-20T16:44:17.122727+07:00",
     "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00",
@@ -76,11 +76,11 @@
     },
     "EVS": {
       "price": 4600.0,
-      "chg_pct": -2.13,
-      "rsi": 30.0,
-      "vol_ratio": 0.73,
+      "chg_pct": 0.0,
+      "rsi": 33.3,
+      "vol_ratio": 0.07,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 4400,
         "buy_zone_high": 4532,
@@ -92,56 +92,58 @@
       "trends": {
         "1 tuần": "ĐI NGANG → (+0.0%)",
         "1 tháng": "GIẢM ↓ (-9.8%)",
-        "3 tháng": "GIẢM ↓ (-11.5%)",
+        "3 tháng": "GIẢM ↓ (-9.8%)",
         "9 tháng": "ĐI NGANG → (-14.8%)"
       },
       "swings": {
         "swing_high": {
           "price": 4900.0,
-          "date": "2026-11-25"
+          "date": "2026-12-03"
         },
         "swing_low": {
           "price": 4400.0,
           "date": "2026-12-02"
         }
       },
-      "tracked_patterns": null,
-      "candles": []
+      "tracked_patterns": "2 đáy quanh 4,400đ, viền cổ 4,900đ",
+      "candles": [
+        "Doji"
+      ]
     },
     "TTA": {
       "price": 10100.0,
       "chg_pct": 0.0,
-      "rsi": 25.0,
-      "vol_ratio": 0.32,
+      "rsi": 27.3,
+      "vol_ratio": 0.01,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 9800,
         "buy_zone_high": 10094,
-        "breakout_level": 11050,
+        "breakout_level": 10950,
         "stoploss_level": 9359,
-        "target_low": 12707,
-        "target_high": 14365
+        "target_low": 12592,
+        "target_high": 14235
       },
       "trends": {
         "1 tuần": "ĐI NGANG → (-0.5%)",
-        "1 tháng": "ĐI NGANG → (-3.8%)",
-        "3 tháng": "GIẢM ↓ (-10.6%)",
-        "9 tháng": "ĐI NGANG → (-10.2%)"
+        "1 tháng": "ĐI NGANG → (-2.9%)",
+        "3 tháng": "GIẢM ↓ (-11.4%)",
+        "9 tháng": "ĐI NGANG → (-8.2%)"
       },
       "swings": {
         "swing_high": {
-          "price": 10450.0,
-          "date": "2026-11-19"
+          "price": 10150.0,
+          "date": "2026-12-03"
         },
         "swing_low": {
           "price": 10000.0,
           "date": "2026-12-01"
         }
       },
-      "tracked_patterns": "chữ nhật 46 phiên 9,800-10,850đ (nén 10.0%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,984-10,260đ",
+      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,993-10,242đ",
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     },
     "SHN": {
@@ -179,5 +181,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-07T09:15:58.880624+07:00"
+  "snapshot_time": "2026-12-07T09:21:00.304620+07:00"
 }
