@@ -42,7 +42,7 @@
       "price": 3700.0,
       "chg_pct": -2.63,
       "rsi": 17.6,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.28,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -78,7 +78,7 @@
       "price": 4700.0,
       "chg_pct": 2.17,
       "rsi": 40.0,
-      "vol_ratio": 1.83,
+      "vol_ratio": 1.79,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -139,7 +139,7 @@
           "date": "2026-12-01"
         }
       },
-      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,992-10,242đ",
+      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,993-10,242đ",
       "candles": []
     },
     "SHN": {
@@ -179,5 +179,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-07T14:30:58.445821+07:00"
+  "snapshot_time": "2026-12-07T14:36:00.696242+07:00"
 }
