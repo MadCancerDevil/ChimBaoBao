@@ -10,7 +10,7 @@
     "NRC:BUY_ZONE": "2026-12-07T09:01:12.217112+07:00",
     "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-12-04T09:20:58.285796+07:00",
-    "EVS:CANDLE_Marubozu tăn": "2026-12-04T09:30:51.111657+07:00",
+    "EVS:CANDLE_Marubozu tăn": "2026-12-07T09:31:02.020382+07:00",
     "EVS:CANDLE_Bullish Engu": "2026-12-04T09:00:57.306734+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
@@ -75,10 +75,10 @@
       ]
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": 0.0,
-      "rsi": 33.3,
-      "vol_ratio": 0.07,
+      "price": 4700.0,
+      "chg_pct": 2.17,
+      "rsi": 40.0,
+      "vol_ratio": 0.88,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -90,10 +90,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-9.8%)",
-        "3 tháng": "GIẢM ↓ (-9.8%)",
-        "9 tháng": "ĐI NGANG → (-14.8%)"
+        "1 tuần": "TĂNG ↑ (+2.2%)",
+        "1 tháng": "GIẢM ↓ (-7.8%)",
+        "3 tháng": "ĐI NGANG → (-7.8%)",
+        "9 tháng": "ĐI NGANG → (-13.0%)"
       },
       "swings": {
         "swing_high": {
@@ -107,7 +107,7 @@
       },
       "tracked_patterns": "2 đáy quanh 4,400đ, viền cổ 4,900đ",
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     },
     "TTA": {
@@ -141,7 +141,7 @@
           "date": "2026-12-01"
         }
       },
-      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,993-10,242đ",
+      "tracked_patterns": "chữ nhật 29 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 9,992-10,242đ",
       "candles": [
         "Marubozu tăng"
       ]
@@ -181,5 +181,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-07T09:21:00.304620+07:00"
+  "snapshot_time": "2026-12-07T09:31:02.021032+07:00"
 }
