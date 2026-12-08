@@ -40,9 +40,9 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3800.0,
-      "chg_pct": 2.7,
-      "rsi": 17.6,
+      "price": 3700.0,
+      "chg_pct": 0.0,
+      "rsi": 12.5,
       "vol_ratio": 0.04,
       "ma_ok": false,
       "macd_ok": false,
@@ -55,10 +55,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.6%)",
-        "1 tháng": "GIẢM ↓ (-17.4%)",
-        "3 tháng": "GIẢM ↓ (-17.4%)",
-        "9 tháng": "GIẢM ↓ (-30.9%)"
+        "1 tuần": "GIẢM ↓ (-5.1%)",
+        "1 tháng": "GIẢM ↓ (-19.6%)",
+        "3 tháng": "GIẢM ↓ (-19.6%)",
+        "9 tháng": "GIẢM ↓ (-32.7%)"
       },
       "swings": {
         "swing_high": {
@@ -72,14 +72,14 @@
       },
       "tracked_patterns": "2 đáy quanh 3,700đ, viền cổ 4,100đ",
       "candles": [
-        "Marubozu tăng"
+        "Doji"
       ]
     },
     "EVS": {
       "price": 4800.0,
       "chg_pct": 2.13,
       "rsi": 45.5,
-      "vol_ratio": 2.03,
+      "vol_ratio": 1.95,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -115,7 +115,7 @@
       "price": 10000.0,
       "chg_pct": -0.99,
       "rsi": 16.7,
-      "vol_ratio": 2.57,
+      "vol_ratio": 2.47,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -148,10 +148,10 @@
       ]
     },
     "SHN": {
-      "price": 5000.0,
-      "chg_pct": -5.66,
-      "rsi": 14.3,
-      "vol_ratio": 0.46,
+      "price": 5100.0,
+      "chg_pct": -3.77,
+      "rsi": 15.0,
+      "vol_ratio": 0.44,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-16.7%)",
-        "1 tháng": "GIẢM ↓ (-26.5%)",
-        "3 tháng": "GIẢM ↓ (-27.5%)",
-        "9 tháng": "TĂNG ↑ (+51.5%)"
+        "1 tuần": "GIẢM ↓ (-15.0%)",
+        "1 tháng": "GIẢM ↓ (-25.0%)",
+        "3 tháng": "GIẢM ↓ (-26.1%)",
+        "9 tháng": "TĂNG ↑ (+54.5%)"
       },
       "swings": {
         "swing_high": {
@@ -179,10 +179,8 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "candles": []
     }
   },
-  "snapshot_time": "2026-12-08T11:10:46.725430+07:00"
+  "snapshot_time": "2026-12-08T11:15:45.690482+07:00"
 }
