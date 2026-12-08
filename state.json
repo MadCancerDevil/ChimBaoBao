@@ -74,10 +74,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4800.0,
-      "chg_pct": 2.13,
-      "rsi": 45.5,
-      "vol_ratio": 1.88,
+      "price": 4700.0,
+      "chg_pct": 0.0,
+      "rsi": 40.0,
+      "vol_ratio": 1.98,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -89,10 +89,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+4.3%)",
-        "1 tháng": "ĐI NGANG → (-2.0%)",
-        "3 tháng": "ĐI NGANG → (-2.0%)",
-        "9 tháng": "ĐI NGANG → (-2.0%)"
+        "1 tuần": "TĂNG ↑ (+2.2%)",
+        "1 tháng": "GIẢM ↓ (-4.1%)",
+        "3 tháng": "ĐI NGANG → (-4.1%)",
+        "9 tháng": "ĐI NGANG → (-4.1%)"
       },
       "swings": {
         "swing_high": {
@@ -105,17 +105,15 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 4,900đ, viền cổ 4,400đ",
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "TTA": {
-      "price": 10000.0,
-      "chg_pct": -0.99,
-      "rsi": 16.7,
-      "vol_ratio": 1.87,
+      "price": 10150.0,
+      "chg_pct": 0.5,
+      "rsi": 27.3,
+      "vol_ratio": 2.18,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 9450,
         "buy_zone_high": 9734,
@@ -125,10 +123,10 @@
         "target_high": 14170
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.0%)",
-        "1 tháng": "ĐI NGANG → (-3.8%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "ĐI NGANG → (-2.4%)"
+        "1 tuần": "ĐI NGANG → (+0.5%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
+        "3 tháng": "GIẢM ↓ (-10.6%)",
+        "9 tháng": "ĐI NGANG → (-1.0%)"
       },
       "swings": {
         "swing_high": {
@@ -141,15 +139,13 @@
         }
       },
       "tracked_patterns": "chữ nhật 30 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,001-10,159đ",
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 4900.0,
       "chg_pct": -7.55,
       "rsi": 13.6,
-      "vol_ratio": 1.29,
+      "vol_ratio": 1.42,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +178,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-08T14:20:41.431603+07:00"
+  "snapshot_time": "2026-12-08T14:25:46.549214+07:00"
 }
