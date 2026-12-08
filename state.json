@@ -76,10 +76,10 @@
       ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 0.0,
-      "rsi": 40.0,
-      "vol_ratio": 1.92,
+      "price": 4800.0,
+      "chg_pct": 2.13,
+      "rsi": 45.5,
+      "vol_ratio": 2.13,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -91,10 +91,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+2.2%)",
-        "1 tháng": "GIẢM ↓ (-4.1%)",
-        "3 tháng": "ĐI NGANG → (-4.1%)",
-        "9 tháng": "ĐI NGANG → (-4.1%)"
+        "1 tuần": "TĂNG ↑ (+4.3%)",
+        "1 tháng": "ĐI NGANG → (-2.0%)",
+        "3 tháng": "ĐI NGANG → (-2.0%)",
+        "9 tháng": "ĐI NGANG → (-2.0%)"
       },
       "swings": {
         "swing_high": {
@@ -107,13 +107,15 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 4,900đ, viền cổ 4,400đ",
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "TTA": {
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 20.0,
-      "vol_ratio": 2.38,
+      "vol_ratio": 2.31,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -146,25 +148,25 @@
       ]
     },
     "SHN": {
-      "price": 5000.0,
-      "chg_pct": -5.66,
-      "rsi": 14.3,
-      "vol_ratio": 0.57,
+      "price": 4900.0,
+      "chg_pct": -7.55,
+      "rsi": 13.6,
+      "vol_ratio": 1.01,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 5000,
-        "buy_zone_high": 5150,
+        "buy_zone_low": 4900,
+        "buy_zone_high": 5047,
         "breakout_level": 9200,
-        "stoploss_level": 4775,
+        "stoploss_level": 4680,
         "target_low": 10580,
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-16.7%)",
-        "1 tháng": "GIẢM ↓ (-26.5%)",
-        "3 tháng": "GIẢM ↓ (-27.5%)",
-        "9 tháng": "TĂNG ↑ (+51.5%)"
+        "1 tuần": "GIẢM ↓ (-18.3%)",
+        "1 tháng": "GIẢM ↓ (-27.9%)",
+        "3 tháng": "GIẢM ↓ (-29.0%)",
+        "9 tháng": "TĂNG ↑ (+48.5%)"
       },
       "swings": {
         "swing_high": {
@@ -172,8 +174,8 @@
           "date": "2026-12-02"
         },
         "swing_low": {
-          "price": 5000.0,
-          "date": "2026-12-04"
+          "price": 5700.0,
+          "date": "2026-11-30"
         }
       },
       "tracked_patterns": null,
@@ -182,5 +184,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-08T13:30:45.230429+07:00"
+  "snapshot_time": "2026-12-08T13:35:44.349021+07:00"
 }
