@@ -15,7 +15,7 @@
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-10-08T10:21:33.001210+07:00",
     "EVS:MACD_CROSS": "2026-12-07T18:02:00.351540+07:00",
-    "TTA:BUY_ZONE": "2026-12-07T13:05:56.608930+07:00",
+    "TTA:BUY_ZONE": "2026-12-08T09:45:49.210453+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
     "NRC:CANDLE_Marubozu giả": "2026-10-26T09:31:37.945101+07:00",
     "TTA:CANDLE_Marubozu tăn": "2026-12-08T09:20:56.490695+07:00",
@@ -111,12 +111,12 @@
       ]
     },
     "TTA": {
-      "price": 10100.0,
-      "chg_pct": 0.0,
-      "rsi": 20.0,
-      "vol_ratio": 0.29,
+      "price": 10000.0,
+      "chg_pct": -0.99,
+      "rsi": 16.7,
+      "vol_ratio": 0.59,
       "ma_ok": false,
-      "macd_ok": true,
+      "macd_ok": false,
       "levels": {
         "buy_zone_low": 9800,
         "buy_zone_high": 10094,
@@ -126,10 +126,10 @@
         "target_high": 14170
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-2.9%)",
-        "3 tháng": "GIẢM ↓ (-11.0%)",
-        "9 tháng": "ĐI NGANG → (-1.5%)"
+        "1 tuần": "ĐI NGANG → (-1.0%)",
+        "1 tháng": "ĐI NGANG → (-3.8%)",
+        "3 tháng": "GIẢM ↓ (-11.9%)",
+        "9 tháng": "ĐI NGANG → (-2.4%)"
       },
       "swings": {
         "swing_high": {
@@ -142,9 +142,7 @@
         }
       },
       "tracked_patterns": "chữ nhật 30 phiên 9,800-10,750đ (nén 9.2%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,001-10,159đ",
-      "candles": [
-        "Marubozu tăng"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 5300.0,
@@ -181,5 +179,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-08T09:40:48.568166+07:00"
+  "snapshot_time": "2026-12-08T09:45:49.210852+07:00"
 }
