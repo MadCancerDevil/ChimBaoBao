@@ -2,12 +2,12 @@
   "last_update_id": 0,
   "last_alerts": {
     "EVS:BUY_ZONE": "2026-12-09T09:55:47.278349+07:00",
-    "SHN:BUY_ZONE": "2026-12-09T09:00:49.239298+07:00",
+    "SHN:BUY_ZONE": "2026-12-09T13:05:47.744069+07:00",
     "SHN:CANDLE_Marubozu tăn": "2026-12-04T09:51:00.697846+07:00",
     "SHN:CANDLE_Evening Star": "2026-08-25T09:58:39.906266+07:00",
     "SHN:CANDLE_Marubozu giả": "2026-12-09T09:00:49.902124+07:00",
     "SHN:CANDLE_Hammer (Búa)": "2026-12-04T10:55:58.545389+07:00",
-    "NRC:BUY_ZONE": "2026-12-09T09:00:48.600422+07:00",
+    "NRC:BUY_ZONE": "2026-12-09T13:05:47.266829+07:00",
     "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-12-09T09:10:43.691100+07:00",
     "EVS:CANDLE_Marubozu tăn": "2026-12-08T09:36:05.041125+07:00",
@@ -76,10 +76,10 @@
       ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 2.17,
-      "rsi": 50.0,
-      "vol_ratio": 0.67,
+      "price": 4600.0,
+      "chg_pct": 0.0,
+      "rsi": 44.4,
+      "vol_ratio": 1.03,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -91,10 +91,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+4.4%)",
-        "1 tháng": "GIẢM ↓ (-6.0%)",
-        "3 tháng": "ĐI NGANG → (-6.0%)",
-        "9 tháng": "ĐI NGANG → (-7.8%)"
+        "1 tuần": "TĂNG ↑ (+2.2%)",
+        "1 tháng": "GIẢM ↓ (-8.0%)",
+        "3 tháng": "ĐI NGANG → (-8.0%)",
+        "9 tháng": "ĐI NGANG → (-9.8%)"
       },
       "swings": {
         "swing_high": {
@@ -107,13 +107,15 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 4,900đ, viền cổ 4,400đ",
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "TTA": {
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 3.28,
+      "vol_ratio": 3.18,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -149,7 +151,7 @@
       "price": 4600.0,
       "chg_pct": -6.12,
       "rsi": 13.6,
-      "vol_ratio": 0.52,
+      "vol_ratio": 0.5,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +184,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-09T13:00:44.113774+07:00"
+  "snapshot_time": "2026-12-09T13:05:47.744108+07:00"
 }
