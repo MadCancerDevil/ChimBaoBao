@@ -37,14 +37,15 @@
     "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00",
     "SHN:CANDLE_Three Black ": "2026-12-04T10:50:56.155752+07:00",
     "TTA:CHART_CONV_DN": "2026-12-09T10:40:46.308088+07:00",
-    "TTA:CHART_CONV_UP": "2026-12-09T14:21:21.584783+07:00"
+    "TTA:CHART_CONV_UP": "2026-12-09T14:21:21.584783+07:00",
+    "NRC:CANDLE_Bullish Engu": "2026-12-09T14:50:49.932860+07:00"
   },
   "snapshot": {
     "NRC": {
-      "price": 3700.0,
-      "chg_pct": 2.78,
-      "rsi": 17.6,
-      "vol_ratio": 0.07,
+      "price": 3800.0,
+      "chg_pct": 5.56,
+      "rsi": 22.2,
+      "vol_ratio": 0.1,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -56,10 +57,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-5.1%)",
-        "1 tháng": "GIẢM ↓ (-19.6%)",
-        "3 tháng": "GIẢM ↓ (-19.6%)",
-        "9 tháng": "GIẢM ↓ (-36.2%)"
+        "1 tuần": "GIẢM ↓ (-2.6%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-17.4%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -73,14 +74,15 @@
       },
       "tracked_patterns": "2 đáy quanh 3,700đ, viền cổ 4,100đ",
       "candles": [
+        "Bullish Engulfing (Nhấn chìm tăng)",
         "Marubozu tăng"
       ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 2.17,
-      "rsi": 50.0,
-      "vol_ratio": 1.35,
+      "price": 4800.0,
+      "chg_pct": 4.35,
+      "rsi": 54.5,
+      "vol_ratio": 1.54,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -92,10 +94,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+4.4%)",
-        "1 tháng": "GIẢM ↓ (-6.0%)",
-        "3 tháng": "ĐI NGANG → (-6.0%)",
-        "9 tháng": "ĐI NGANG → (-7.8%)"
+        "1 tuần": "TĂNG ↑ (+6.7%)",
+        "1 tháng": "GIẢM ↓ (-4.0%)",
+        "3 tháng": "ĐI NGANG → (-4.0%)",
+        "9 tháng": "ĐI NGANG → (-5.9%)"
       },
       "swings": {
         "swing_high": {
@@ -111,10 +113,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 10150.0,
-      "chg_pct": 0.5,
-      "rsi": 33.3,
-      "vol_ratio": 2.38,
+      "price": 10100.0,
+      "chg_pct": 0.0,
+      "rsi": 25.0,
+      "vol_ratio": 2.39,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -126,10 +128,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.5%)",
-        "1 tháng": "ĐI NGANG → (-2.4%)",
-        "3 tháng": "GIẢM ↓ (-10.6%)",
-        "9 tháng": "ĐI NGANG → (-2.9%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "ĐI NGANG → (-2.9%)",
+        "3 tháng": "GIẢM ↓ (-11.0%)",
+        "9 tháng": "ĐI NGANG → (-3.3%)"
       },
       "swings": {
         "swing_high": {
@@ -142,15 +144,13 @@
         }
       },
       "tracked_patterns": "chữ nhật 16 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,009-10,138đ",
-      "candles": [
-        "Marubozu tăng"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 4800.0,
       "chg_pct": -2.04,
       "rsi": 15.0,
-      "vol_ratio": 0.45,
+      "vol_ratio": 0.52,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -183,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-09T14:40:45.769425+07:00"
+  "snapshot_time": "2026-12-09T14:50:49.933468+07:00"
 }
