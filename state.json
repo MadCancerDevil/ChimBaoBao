@@ -149,9 +149,9 @@
     },
     "SHN": {
       "price": 4900.0,
-      "chg_pct": -7.55,
-      "rsi": 13.6,
-      "vol_ratio": 1.52,
+      "chg_pct": 0.0,
+      "rsi": 15.8,
+      "vol_ratio": 0.01,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-18.3%)",
-        "1 tháng": "GIẢM ↓ (-27.9%)",
-        "3 tháng": "GIẢM ↓ (-29.0%)",
-        "9 tháng": "TĂNG ↑ (+48.5%)"
+        "1 tuần": "GIẢM ↓ (-14.0%)",
+        "1 tháng": "GIẢM ↓ (-23.4%)",
+        "3 tháng": "GIẢM ↓ (-31.0%)",
+        "9 tháng": "TĂNG ↑ (+44.1%)"
       },
       "swings": {
         "swing_high": {
@@ -180,9 +180,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Marubozu giảm"
+        "Doji"
       ]
     }
   },
-  "snapshot_time": "2026-12-09T09:00:49.902160+07:00"
+  "snapshot_time": "2026-12-09T09:05:46.733133+07:00"
 }
