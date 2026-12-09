@@ -79,7 +79,7 @@
       "price": 4700.0,
       "chg_pct": 2.17,
       "rsi": 50.0,
-      "vol_ratio": 0.34,
+      "vol_ratio": 0.33,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -113,7 +113,7 @@
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 3.94,
+      "vol_ratio": 3.79,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -146,10 +146,10 @@
       ]
     },
     "SHN": {
-      "price": 4800.0,
-      "chg_pct": -2.04,
-      "rsi": 15.0,
-      "vol_ratio": 0.2,
+      "price": 4700.0,
+      "chg_pct": -4.08,
+      "rsi": 14.3,
+      "vol_ratio": 0.49,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -161,10 +161,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-15.8%)",
-        "1 tháng": "GIẢM ↓ (-25.0%)",
-        "3 tháng": "GIẢM ↓ (-32.4%)",
-        "9 tháng": "TĂNG ↑ (+41.2%)"
+        "1 tuần": "GIẢM ↓ (-17.5%)",
+        "1 tháng": "GIẢM ↓ (-26.6%)",
+        "3 tháng": "GIẢM ↓ (-33.8%)",
+        "9 tháng": "TĂNG ↑ (+38.2%)"
       },
       "swings": {
         "swing_high": {
@@ -177,8 +177,10 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Marubozu giảm"
+      ]
     }
   },
-  "snapshot_time": "2026-12-09T11:05:42.366660+07:00"
+  "snapshot_time": "2026-12-09T11:10:48.571401+07:00"
 }
