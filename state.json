@@ -43,7 +43,7 @@
       "price": 3600.0,
       "chg_pct": 0.0,
       "rsi": 12.5,
-      "vol_ratio": 0.07,
+      "vol_ratio": 0.06,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,7 +79,7 @@
       "price": 4500.0,
       "chg_pct": -2.17,
       "rsi": 40.0,
-      "vol_ratio": 0.3,
+      "vol_ratio": 0.28,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -115,7 +115,7 @@
       "price": 10000.0,
       "chg_pct": -0.99,
       "rsi": 20.0,
-      "vol_ratio": 0.45,
+      "vol_ratio": 0.41,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -151,14 +151,14 @@
       "price": 4800.0,
       "chg_pct": -2.04,
       "rsi": 15.0,
-      "vol_ratio": 0.16,
+      "vol_ratio": 0.21,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 4800,
-        "buy_zone_high": 4944,
+        "buy_zone_low": 4700,
+        "buy_zone_high": 4841,
         "breakout_level": 9200,
-        "stoploss_level": 4584,
+        "stoploss_level": 4488,
         "target_low": 10580,
         "target_high": 11960
       },
@@ -179,10 +179,8 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "candles": []
     }
   },
-  "snapshot_time": "2026-12-09T09:55:47.278992+07:00"
+  "snapshot_time": "2026-12-09T10:00:43.612000+07:00"
 }
