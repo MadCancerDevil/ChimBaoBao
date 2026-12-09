@@ -26,7 +26,7 @@
     "SHN:CANDLE_Bullish Engu": "2026-11-16T16:03:39.736930+07:00",
     "TTA:CANDLE_Hammer (Búa)": "2026-11-02T14:30:58.043994+07:00",
     "EVS:CANDLE_Marubozu giả": "2026-10-21T09:56:11.689545+07:00",
-    "TTA:VOL_SPIKE": "2026-12-08T09:55:54.480237+07:00",
+    "TTA:VOL_SPIKE": "2026-12-09T10:40:45.798912+07:00",
     "TTA:CANDLE_Bearish Engu": "2026-10-07T14:21:39.349302+07:00",
     "SHN:CANDLE_Bearish Engu": "2026-12-03T06:56:06.763983+07:00",
     "TTA:CANDLE_Marubozu giả": "2026-10-09T11:01:35.468776+07:00",
@@ -36,14 +36,14 @@
     "NRC:VOL_SPIKE": "2026-11-20T16:44:17.122727+07:00",
     "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00",
     "SHN:CANDLE_Three Black ": "2026-12-04T10:50:56.155752+07:00",
-    "TTA:CHART_CONV_DN": "2026-12-08T10:15:44.434573+07:00"
+    "TTA:CHART_CONV_DN": "2026-12-09T10:40:46.308088+07:00"
   },
   "snapshot": {
     "NRC": {
       "price": 3600.0,
       "chg_pct": 0.0,
       "rsi": 12.5,
-      "vol_ratio": 0.05,
+      "vol_ratio": 0.1,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,7 +79,7 @@
       "price": 4700.0,
       "chg_pct": 2.17,
       "rsi": 50.0,
-      "vol_ratio": 0.36,
+      "vol_ratio": 0.43,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -113,7 +113,7 @@
       "price": 10000.0,
       "chg_pct": -0.99,
       "rsi": 20.0,
-      "vol_ratio": 2.08,
+      "vol_ratio": 3.78,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -149,7 +149,7 @@
       "price": 4900.0,
       "chg_pct": 0.0,
       "rsi": 15.8,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.17,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-09T10:35:42.242381+07:00"
+  "snapshot_time": "2026-12-09T10:40:46.308528+07:00"
 }
