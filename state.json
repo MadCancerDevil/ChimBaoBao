@@ -79,7 +79,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 44.4,
-      "vol_ratio": 1.14,
+      "vol_ratio": 1.17,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -112,12 +112,12 @@
       ]
     },
     "TTA": {
-      "price": 10000.0,
-      "chg_pct": -0.99,
-      "rsi": 20.0,
-      "vol_ratio": 2.37,
+      "price": 10050.0,
+      "chg_pct": -0.5,
+      "rsi": 22.2,
+      "vol_ratio": 2.32,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 9450,
         "buy_zone_high": 9734,
@@ -127,10 +127,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.0%)",
-        "1 tháng": "ĐI NGANG → (-3.8%)",
-        "3 tháng": "GIẢM ↓ (-11.9%)",
-        "9 tháng": "ĐI NGANG → (-4.3%)"
+        "1 tuần": "ĐI NGANG → (-0.5%)",
+        "1 tháng": "ĐI NGANG → (-3.4%)",
+        "3 tháng": "GIẢM ↓ (-11.5%)",
+        "9 tháng": "ĐI NGANG → (-3.8%)"
       },
       "swings": {
         "swing_high": {
@@ -143,9 +143,7 @@
         }
       },
       "tracked_patterns": "chữ nhật 16 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,009-10,138đ",
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 4800.0,
@@ -184,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-09T14:00:43.629161+07:00"
+  "snapshot_time": "2026-12-09T14:05:52.080847+07:00"
 }
