@@ -36,14 +36,15 @@
     "NRC:VOL_SPIKE": "2026-11-20T16:44:17.122727+07:00",
     "EVS:CANDLE_Hammer (Búa)": "2026-11-02T14:26:02.074099+07:00",
     "SHN:CANDLE_Three Black ": "2026-12-04T10:50:56.155752+07:00",
-    "TTA:CHART_CONV_DN": "2026-12-09T10:40:46.308088+07:00"
+    "TTA:CHART_CONV_DN": "2026-12-09T10:40:46.308088+07:00",
+    "TTA:CHART_CONV_UP": "2026-12-09T14:21:21.584783+07:00"
   },
   "snapshot": {
     "NRC": {
       "price": 3700.0,
       "chg_pct": 2.78,
       "rsi": 17.6,
-      "vol_ratio": 0.08,
+      "vol_ratio": 0.07,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,7 +80,7 @@
       "price": 4600.0,
       "chg_pct": 0.0,
       "rsi": 44.4,
-      "vol_ratio": 1.12,
+      "vol_ratio": 1.16,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -112,10 +113,10 @@
       ]
     },
     "TTA": {
-      "price": 10100.0,
-      "chg_pct": 0.0,
-      "rsi": 25.0,
-      "vol_ratio": 2.53,
+      "price": 10150.0,
+      "chg_pct": 0.5,
+      "rsi": 33.3,
+      "vol_ratio": 2.52,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -127,10 +128,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-2.9%)",
-        "3 tháng": "GIẢM ↓ (-11.0%)",
-        "9 tháng": "ĐI NGANG → (-3.3%)"
+        "1 tuần": "ĐI NGANG → (+0.5%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
+        "3 tháng": "GIẢM ↓ (-10.6%)",
+        "9 tháng": "ĐI NGANG → (-2.9%)"
       },
       "swings": {
         "swing_high": {
@@ -151,7 +152,7 @@
       "price": 4800.0,
       "chg_pct": -2.04,
       "rsi": 15.0,
-      "vol_ratio": 0.49,
+      "vol_ratio": 0.47,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -184,5 +185,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-09T14:15:47.705394+07:00"
+  "snapshot_time": "2026-12-09T14:21:21.585189+07:00"
 }
