@@ -112,10 +112,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 10150.0,
-      "chg_pct": 0.5,
-      "rsi": 37.5,
-      "vol_ratio": 1.14,
+      "price": 10100.0,
+      "chg_pct": 0.0,
+      "rsi": 28.6,
+      "vol_ratio": 1.12,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -127,10 +127,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.5%)",
-        "1 tháng": "ĐI NGANG → (+1.5%)",
-        "3 tháng": "GIẢM ↓ (-9.8%)",
-        "9 tháng": "ĐI NGANG → (-5.6%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "ĐI NGANG → (+1.0%)",
+        "3 tháng": "GIẢM ↓ (-10.2%)",
+        "9 tháng": "ĐI NGANG → (-6.0%)"
       },
       "swings": {
         "swing_high": {
@@ -149,7 +149,7 @@
       "price": 5200.0,
       "chg_pct": 8.33,
       "rsi": 29.2,
-      "vol_ratio": 1.43,
+      "vol_ratio": 1.4,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -183,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-10T14:10:46.888931+07:00"
+  "snapshot_time": "2026-12-10T14:15:37.266700+07:00"
 }
