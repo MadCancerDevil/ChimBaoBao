@@ -81,7 +81,7 @@
       "price": 4700.0,
       "chg_pct": -2.08,
       "rsi": 45.5,
-      "vol_ratio": 0.12,
+      "vol_ratio": 0.11,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -144,14 +144,14 @@
           "date": "2026-12-08"
         }
       },
-      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,017-10,117đ",
+      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,016-10,117đ",
       "candles": []
     },
     "SHN": {
       "price": 5100.0,
       "chg_pct": 6.25,
       "rsi": 26.1,
-      "vol_ratio": 0.52,
+      "vol_ratio": 0.72,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -180,10 +180,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Bullish Engulfing (Nhấn chìm tăng)",
-        "Marubozu tăng"
+        "Bullish Engulfing (Nhấn chìm tăng)"
       ]
     }
   },
-  "snapshot_time": "2026-12-10T10:30:42.953222+07:00"
+  "snapshot_time": "2026-12-10T10:35:48.090547+07:00"
 }
