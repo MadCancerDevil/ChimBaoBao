@@ -42,9 +42,9 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3700.0,
-      "chg_pct": -2.63,
-      "rsi": 26.7,
+      "price": 3800.0,
+      "chg_pct": 0.0,
+      "rsi": 28.6,
       "vol_ratio": 0.02,
       "ma_ok": false,
       "macd_ok": false,
@@ -57,10 +57,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-21.3%)",
-        "3 tháng": "GIẢM ↓ (-19.6%)",
-        "9 tháng": "GIẢM ↓ (-36.2%)"
+        "1 tuần": "TĂNG ↑ (+2.7%)",
+        "1 tháng": "GIẢM ↓ (-19.1%)",
+        "3 tháng": "GIẢM ↓ (-17.4%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -74,14 +74,14 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": -2.08,
-      "rsi": 45.5,
-      "vol_ratio": 0.13,
+      "price": 4600.0,
+      "chg_pct": -4.17,
+      "rsi": 41.7,
+      "vol_ratio": 0.21,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -93,10 +93,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-7.8%)",
-        "3 tháng": "ĐI NGANG → (-2.1%)",
-        "9 tháng": "ĐI NGANG → (-13.0%)"
+        "1 tuần": "GIẢM ↓ (-2.1%)",
+        "1 tháng": "GIẢM ↓ (-9.8%)",
+        "3 tháng": "ĐI NGANG → (-4.2%)",
+        "9 tháng": "ĐI NGANG → (-14.8%)"
       },
       "swings": {
         "swing_high": {
@@ -117,7 +117,7 @@
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 28.6,
-      "vol_ratio": 1.53,
+      "vol_ratio": 1.48,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -144,14 +144,14 @@
           "date": "2026-12-08"
         }
       },
-      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,016-10,117đ",
+      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,017-10,117đ",
       "candles": []
     },
     "SHN": {
       "price": 5200.0,
       "chg_pct": 8.33,
       "rsi": 29.2,
-      "vol_ratio": 1.23,
+      "vol_ratio": 1.19,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -185,5 +185,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-10T13:05:50.563234+07:00"
+  "snapshot_time": "2026-12-10T13:10:40.218083+07:00"
 }
