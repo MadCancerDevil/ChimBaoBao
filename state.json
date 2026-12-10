@@ -144,7 +144,7 @@
           "date": "2026-12-08"
         }
       },
-      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,017-10,117đ",
+      "tracked_patterns": "chữ nhật 17 phiên 9,450-10,450đ (nén 9.8%); 3 đáy quanh 10,000đ, viền cổ 10,450đ; hội tụ (nêm/tam giác dốc xuống) 10,016-10,117đ",
       "candles": [
         "Doji"
       ]
@@ -186,5 +186,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-10T09:20:41.251225+07:00"
+  "snapshot_time": "2026-12-10T09:25:50.347605+07:00"
 }
