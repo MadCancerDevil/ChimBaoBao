@@ -42,10 +42,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3600.0,
-      "chg_pct": -2.7,
-      "rsi": 28.6,
-      "vol_ratio": 0.13,
+      "price": 3700.0,
+      "chg_pct": 0.0,
+      "rsi": 30.8,
+      "vol_ratio": 0.16,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -57,10 +57,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-5.3%)",
-        "1 tháng": "GIẢM ↓ (-21.7%)",
-        "3 tháng": "GIẢM ↓ (-21.7%)",
-        "9 tháng": "GIẢM ↓ (-37.9%)"
+        "1 tuần": "GIẢM ↓ (-2.6%)",
+        "1 tháng": "GIẢM ↓ (-19.6%)",
+        "3 tháng": "GIẢM ↓ (-19.6%)",
+        "9 tháng": "GIẢM ↓ (-36.2%)"
       },
       "swings": {
         "swing_high": {
@@ -74,14 +74,14 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Evening Star (Sao Hôm)"
+        "Doji"
       ]
     },
     "EVS": {
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 45.5,
-      "vol_ratio": 0.66,
+      "vol_ratio": 0.64,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -115,7 +115,7 @@
       "price": 10150.0,
       "chg_pct": 0.0,
       "rsi": 28.6,
-      "vol_ratio": 0.48,
+      "vol_ratio": 0.47,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -149,7 +149,7 @@
       "price": 5700.0,
       "chg_pct": 9.62,
       "rsi": 41.4,
-      "vol_ratio": 2.63,
+      "vol_ratio": 2.57,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -182,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-11T14:10:38.863418+07:00"
+  "snapshot_time": "2026-12-11T14:15:41.220051+07:00"
 }
