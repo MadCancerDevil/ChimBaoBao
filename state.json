@@ -3,7 +3,7 @@
   "last_alerts": {
     "EVS:BUY_ZONE": "2026-12-09T09:55:47.278349+07:00",
     "SHN:BUY_ZONE": "2026-12-09T13:05:47.744069+07:00",
-    "SHN:CANDLE_Marubozu tăn": "2026-12-10T10:40:40.230531+07:00",
+    "SHN:CANDLE_Marubozu tăn": "2026-12-11T09:25:42.163840+07:00",
     "SHN:CANDLE_Evening Star": "2026-08-25T09:58:39.906266+07:00",
     "SHN:CANDLE_Marubozu giả": "2026-12-09T09:00:49.902124+07:00",
     "SHN:CANDLE_Hammer (Búa)": "2026-12-09T21:20:27.791758+07:00",
@@ -45,7 +45,7 @@
       "price": 3700.0,
       "chg_pct": 0.0,
       "rsi": 30.8,
-      "vol_ratio": 0.0,
+      "vol_ratio": 0.01,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -148,10 +148,10 @@
       ]
     },
     "SHN": {
-      "price": 5200.0,
-      "chg_pct": 0.0,
-      "rsi": 29.2,
-      "vol_ratio": 0.01,
+      "price": 5500.0,
+      "chg_pct": 5.77,
+      "rsi": 37.0,
+      "vol_ratio": 0.55,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.9%)",
-        "1 tháng": "GIẢM ↓ (-22.4%)",
-        "3 tháng": "GIẢM ↓ (-22.4%)",
-        "9 tháng": "TĂNG ↑ (+48.6%)"
+        "1 tuần": "TĂNG ↑ (+3.8%)",
+        "1 tháng": "GIẢM ↓ (-17.9%)",
+        "3 tháng": "GIẢM ↓ (-17.9%)",
+        "9 tháng": "TĂNG ↑ (+57.1%)"
       },
       "swings": {
         "swing_high": {
@@ -180,9 +180,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Doji"
+        "Marubozu tăng"
       ]
     }
   },
-  "snapshot_time": "2026-12-11T09:20:45.138849+07:00"
+  "snapshot_time": "2026-12-11T09:25:42.163866+07:00"
 }
