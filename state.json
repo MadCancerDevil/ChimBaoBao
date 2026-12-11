@@ -42,10 +42,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3600.0,
-      "chg_pct": -2.7,
-      "rsi": 28.6,
-      "vol_ratio": 0.15,
+      "price": 3800.0,
+      "chg_pct": 2.7,
+      "rsi": 35.7,
+      "vol_ratio": 0.25,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -57,10 +57,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-5.3%)",
-        "1 tháng": "GIẢM ↓ (-21.7%)",
-        "3 tháng": "GIẢM ↓ (-21.7%)",
-        "9 tháng": "GIẢM ↓ (-37.9%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "GIẢM ↓ (-17.4%)",
+        "3 tháng": "GIẢM ↓ (-17.4%)",
+        "9 tháng": "GIẢM ↓ (-34.5%)"
       },
       "swings": {
         "swing_high": {
@@ -73,15 +73,13 @@
         }
       },
       "tracked_patterns": null,
-      "candles": [
-        "Evening Star (Sao Hôm)"
-      ]
+      "candles": []
     },
     "EVS": {
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 45.5,
-      "vol_ratio": 0.83,
+      "vol_ratio": 0.81,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -112,10 +110,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 10200.0,
-      "chg_pct": 0.49,
-      "rsi": 37.5,
-      "vol_ratio": 0.43,
+      "price": 10100.0,
+      "chg_pct": -0.49,
+      "rsi": 25.0,
+      "vol_ratio": 0.45,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -127,10 +125,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+1.0%)",
-        "1 tháng": "ĐI NGANG → (-2.4%)",
-        "3 tháng": "ĐI NGANG → (-7.7%)",
-        "9 tháng": "ĐI NGANG → (-8.9%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "ĐI NGANG → (-3.3%)",
+        "3 tháng": "GIẢM ↓ (-8.6%)",
+        "9 tháng": "ĐI NGANG → (-9.8%)"
       },
       "swings": {
         "swing_high": {
@@ -144,14 +142,14 @@
       },
       "tracked_patterns": "chữ nhật 18 phiên 9,450-10,450đ (nén 9.8%); 2 đỉnh quanh 10,150đ, viền cổ 9,450đ",
       "candles": [
-        "Three White Soldiers (3 chàng lính)"
+        "Doji"
       ]
     },
     "SHN": {
       "price": 5700.0,
       "chg_pct": 9.62,
       "rsi": 41.4,
-      "vol_ratio": 2.8,
+      "vol_ratio": 2.86,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -184,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-11T14:40:39.651840+07:00"
+  "snapshot_time": "2026-12-11T14:50:45.379107+07:00"
 }
