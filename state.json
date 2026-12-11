@@ -45,7 +45,7 @@
       "price": 3700.0,
       "chg_pct": 0.0,
       "rsi": 30.8,
-      "vol_ratio": 0.11,
+      "vol_ratio": 0.1,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -81,7 +81,7 @@
       "price": 4600.0,
       "chg_pct": -2.13,
       "rsi": 41.7,
-      "vol_ratio": 0.19,
+      "vol_ratio": 0.18,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -117,7 +117,7 @@
       "price": 10050.0,
       "chg_pct": -0.99,
       "rsi": 22.2,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.38,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -151,7 +151,7 @@
       "price": 5700.0,
       "chg_pct": 9.62,
       "rsi": 41.4,
-      "vol_ratio": 4.22,
+      "vol_ratio": 4.05,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -184,5 +184,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-11T11:00:43.840230+07:00"
+  "snapshot_time": "2026-12-11T11:05:35.361072+07:00"
 }
