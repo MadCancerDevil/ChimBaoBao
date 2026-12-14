@@ -110,10 +110,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 10100.0,
-      "chg_pct": -0.49,
+      "price": 10150.0,
+      "chg_pct": 0.5,
       "rsi": 25.0,
-      "vol_ratio": 0.45,
+      "vol_ratio": 0.0,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -125,10 +125,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-3.3%)",
-        "3 tháng": "GIẢM ↓ (-8.6%)",
-        "9 tháng": "ĐI NGANG → (-9.8%)"
+        "1 tuần": "ĐI NGANG → (+0.5%)",
+        "1 tháng": "ĐI NGANG → (-2.9%)",
+        "3 tháng": "ĐI NGANG → (-7.7%)",
+        "9 tháng": "ĐI NGANG → (-10.2%)"
       },
       "swings": {
         "swing_high": {
@@ -140,7 +140,7 @@
           "date": "2026-12-08"
         }
       },
-      "tracked_patterns": "chữ nhật 18 phiên 9,450-10,450đ (nén 9.8%); 2 đỉnh quanh 10,150đ, viền cổ 9,450đ",
+      "tracked_patterns": "chữ nhật 19 phiên 9,450-10,450đ (nén 9.8%); 2 đỉnh quanh 10,150đ, viền cổ 9,450đ",
       "candles": [
         "Doji"
       ]
@@ -182,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-14T09:01:21.068671+07:00"
+  "snapshot_time": "2026-12-14T09:16:20.911355+07:00"
 }
