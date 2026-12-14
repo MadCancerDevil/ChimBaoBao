@@ -81,7 +81,7 @@
       "price": 4700.0,
       "chg_pct": 0.0,
       "rsi": 45.5,
-      "vol_ratio": 0.48,
+      "vol_ratio": 0.46,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -117,7 +117,7 @@
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 14.3,
-      "vol_ratio": 0.23,
+      "vol_ratio": 0.22,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -148,10 +148,10 @@
       "candles": []
     },
     "SHN": {
-      "price": 5500.0,
-      "chg_pct": -3.51,
-      "rsi": 34.5,
-      "vol_ratio": 0.87,
+      "price": 5400.0,
+      "chg_pct": -5.26,
+      "rsi": 33.3,
+      "vol_ratio": 0.85,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+3.8%)",
-        "1 tháng": "GIẢM ↓ (-17.9%)",
-        "3 tháng": "GIẢM ↓ (-19.1%)",
-        "9 tháng": "TĂNG ↑ (+52.8%)"
+        "1 tuần": "ĐI NGANG → (+1.9%)",
+        "1 tháng": "GIẢM ↓ (-19.4%)",
+        "3 tháng": "GIẢM ↓ (-20.6%)",
+        "9 tháng": "TĂNG ↑ (+50.0%)"
       },
       "swings": {
         "swing_high": {
@@ -179,8 +179,10 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Dark Cloud Cover (Mây đen)"
+      ]
     }
   },
-  "snapshot_time": "2026-12-14T14:01:21.799960+07:00"
+  "snapshot_time": "2026-12-14T14:06:22.584270+07:00"
 }
