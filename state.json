@@ -8,7 +8,7 @@
     "SHN:CANDLE_Marubozu giả": "2026-12-09T09:00:49.902124+07:00",
     "SHN:CANDLE_Hammer (Búa)": "2026-12-09T21:20:27.791758+07:00",
     "NRC:BUY_ZONE": "2026-12-11T13:00:46.333349+07:00",
-    "SHN:MACD_CROSS": "2026-09-17T19:37:31.413179+07:00",
+    "SHN:MACD_CROSS": "2026-12-14T09:31:23.650132+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-12-10T13:00:49.749830+07:00",
     "EVS:CANDLE_Marubozu tăn": "2026-12-08T09:36:05.041125+07:00",
     "EVS:CANDLE_Bullish Engu": "2026-12-07T13:46:00.638651+07:00",
@@ -76,10 +76,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4700.0,
-      "chg_pct": 0.0,
-      "rsi": 45.5,
-      "vol_ratio": 0.39,
+      "price": 4600.0,
+      "chg_pct": -2.13,
+      "rsi": 41.7,
+      "vol_ratio": 0.6,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -91,10 +91,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-7.8%)",
-        "3 tháng": "ĐI NGANG → (-2.1%)",
-        "9 tháng": "ĐI NGANG → (-7.8%)"
+        "1 tuần": "GIẢM ↓ (-2.1%)",
+        "1 tháng": "GIẢM ↓ (-9.8%)",
+        "3 tháng": "ĐI NGANG → (-4.2%)",
+        "9 tháng": "ĐI NGANG → (-9.8%)"
       },
       "swings": {
         "swing_high": {
@@ -108,7 +108,7 @@
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 4,900đ",
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     },
     "TTA": {
@@ -149,11 +149,11 @@
     },
     "SHN": {
       "price": 5700.0,
-      "chg_pct": 9.62,
-      "rsi": 41.4,
-      "vol_ratio": 2.86,
+      "chg_pct": 0.0,
+      "rsi": 37.0,
+      "vol_ratio": 0.05,
       "ma_ok": false,
-      "macd_ok": false,
+      "macd_ok": true,
       "levels": {
         "buy_zone_low": 4600,
         "buy_zone_high": 4738,
@@ -165,8 +165,8 @@
       "trends": {
         "1 tuần": "TĂNG ↑ (+7.5%)",
         "1 tháng": "GIẢM ↓ (-14.9%)",
-        "3 tháng": "GIẢM ↓ (-14.9%)",
-        "9 tháng": "TĂNG ↑ (+62.9%)"
+        "3 tháng": "GIẢM ↓ (-16.2%)",
+        "9 tháng": "TĂNG ↑ (+58.3%)"
       },
       "swings": {
         "swing_high": {
@@ -180,9 +180,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Marubozu tăng"
+        "Marubozu giảm"
       ]
     }
   },
-  "snapshot_time": "2026-12-14T09:26:18.747147+07:00"
+  "snapshot_time": "2026-12-14T09:31:23.650171+07:00"
 }
