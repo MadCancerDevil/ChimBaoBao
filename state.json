@@ -81,7 +81,7 @@
       "price": 4600.0,
       "chg_pct": -2.13,
       "rsi": 41.7,
-      "vol_ratio": 0.38,
+      "vol_ratio": 0.37,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -117,7 +117,7 @@
       "price": 10200.0,
       "chg_pct": 0.99,
       "rsi": 33.3,
-      "vol_ratio": 0.12,
+      "vol_ratio": 0.11,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -148,10 +148,10 @@
       "candles": []
     },
     "SHN": {
-      "price": 5300.0,
-      "chg_pct": -7.02,
-      "rsi": 32.3,
-      "vol_ratio": 1.07,
+      "price": 5400.0,
+      "chg_pct": -5.26,
+      "rsi": 33.3,
+      "vol_ratio": 1.04,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -163,10 +163,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-20.9%)",
-        "3 tháng": "GIẢM ↓ (-22.1%)",
-        "9 tháng": "TĂNG ↑ (+47.2%)"
+        "1 tuần": "ĐI NGANG → (+1.9%)",
+        "1 tháng": "GIẢM ↓ (-19.4%)",
+        "3 tháng": "GIẢM ↓ (-20.6%)",
+        "9 tháng": "TĂNG ↑ (+50.0%)"
       },
       "swings": {
         "swing_high": {
@@ -180,10 +180,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Dark Cloud Cover (Mây đen)",
-        "Marubozu giảm"
+        "Dark Cloud Cover (Mây đen)"
       ]
     }
   },
-  "snapshot_time": "2026-12-14T13:01:25.266609+07:00"
+  "snapshot_time": "2026-12-14T13:06:24.272778+07:00"
 }
