@@ -45,7 +45,7 @@
       "price": 3600.0,
       "chg_pct": -2.7,
       "rsi": 33.3,
-      "vol_ratio": 1.15,
+      "vol_ratio": 1.16,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -78,10 +78,10 @@
       ]
     },
     "EVS": {
-      "price": 4500.0,
-      "chg_pct": -2.17,
-      "rsi": 41.7,
-      "vol_ratio": 3.16,
+      "price": 4600.0,
+      "chg_pct": 0.0,
+      "rsi": 45.5,
+      "vol_ratio": 2.85,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -93,10 +93,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.2%)",
-        "1 tháng": "GIẢM ↓ (-10.0%)",
-        "3 tháng": "ĐI NGANG → (-4.3%)",
-        "9 tháng": "ĐI NGANG → (-13.5%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "GIẢM ↓ (-8.0%)",
+        "3 tháng": "ĐI NGANG → (-2.1%)",
+        "9 tháng": "ĐI NGANG → (-11.5%)"
       },
       "swings": {
         "swing_high": {
@@ -110,14 +110,14 @@
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 4,900đ",
       "candles": [
-        "Marubozu giảm"
+        "Doji"
       ]
     },
     "TTA": {
       "price": 10050.0,
       "chg_pct": -0.5,
       "rsi": 20.0,
-      "vol_ratio": 0.06,
+      "vol_ratio": 0.07,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -151,9 +151,9 @@
     },
     "SHN": {
       "price": 5400.0,
-      "chg_pct": -5.26,
-      "rsi": 33.3,
-      "vol_ratio": 0.83,
+      "chg_pct": 0.0,
+      "rsi": 34.5,
+      "vol_ratio": 0.01,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -165,10 +165,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+1.9%)",
-        "1 tháng": "GIẢM ↓ (-19.4%)",
-        "3 tháng": "GIẢM ↓ (-20.6%)",
-        "9 tháng": "TĂNG ↑ (+50.0%)"
+        "1 tuần": "TĂNG ↑ (+10.2%)",
+        "1 tháng": "GIẢM ↓ (-18.2%)",
+        "3 tháng": "GIẢM ↓ (-14.3%)",
+        "9 tháng": "TĂNG ↑ (+45.9%)"
       },
       "swings": {
         "swing_high": {
@@ -182,9 +182,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Dark Cloud Cover (Mây đen)"
+        "Doji"
       ]
     }
   },
-  "snapshot_time": "2026-12-15T10:11:19.980268+07:00"
+  "snapshot_time": "2026-12-15T10:21:21.581326+07:00"
 }
