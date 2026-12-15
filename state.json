@@ -49,10 +49,10 @@
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 3600,
-        "buy_zone_high": 3708,
+        "buy_zone_low": 3500,
+        "buy_zone_high": 3605,
         "breakout_level": 5000,
-        "stoploss_level": 3438,
+        "stoploss_level": 3342,
         "target_low": 5750,
         "target_high": 6500
       },
@@ -69,7 +69,7 @@
         },
         "swing_low": {
           "price": 3600.0,
-          "date": "2026-12-11"
+          "date": "2026-12-07"
         }
       },
       "tracked_patterns": null,
@@ -81,7 +81,7 @@
       "price": 4500.0,
       "chg_pct": -2.17,
       "rsi": 41.7,
-      "vol_ratio": 1.4,
+      "vol_ratio": 1.37,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -117,7 +117,7 @@
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 25.0,
-      "vol_ratio": 0.74,
+      "vol_ratio": 0.72,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -151,7 +151,7 @@
       "price": 5300.0,
       "chg_pct": -1.85,
       "rsi": 33.3,
-      "vol_ratio": 0.41,
+      "vol_ratio": 0.43,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -182,5 +182,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-15T14:06:23.118208+07:00"
+  "snapshot_time": "2026-12-15T14:11:22.290407+07:00"
 }
