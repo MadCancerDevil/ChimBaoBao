@@ -10,7 +10,7 @@
     "NRC:BUY_ZONE": "2026-12-16T13:06:27.216945+07:00",
     "SHN:MACD_CROSS": "2026-12-15T09:01:30.810880+07:00",
     "NRC:CANDLE_Marubozu tăn": "2026-12-15T09:31:27.491955+07:00",
-    "EVS:CANDLE_Marubozu tăn": "2026-12-16T09:31:20.651548+07:00",
+    "EVS:CANDLE_Marubozu tăn": "2026-12-16T13:51:25.326953+07:00",
     "EVS:CANDLE_Bullish Engu": "2026-12-07T13:46:00.638651+07:00",
     "NRC:MACD_CROSS": "2026-11-10T16:20:12.437998+07:00",
     "SHN:VOL_SPIKE": "2026-12-11T09:40:41.798814+07:00",
@@ -46,7 +46,7 @@
       "price": 3500.0,
       "chg_pct": 0.0,
       "rsi": 33.3,
-      "vol_ratio": 0.94,
+      "vol_ratio": 0.92,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,10 +79,10 @@
       ]
     },
     "EVS": {
-      "price": 4900.0,
-      "chg_pct": 6.52,
-      "rsi": 61.5,
-      "vol_ratio": 3.56,
+      "price": 5000.0,
+      "chg_pct": 8.7,
+      "rsi": 64.3,
+      "vol_ratio": 3.47,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -94,10 +94,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+2.1%)",
-        "1 tháng": "ĐI NGANG → (+0.0%)",
-        "3 tháng": "ĐI NGANG → (-2.0%)",
-        "9 tháng": "ĐI NGANG → (-7.5%)"
+        "1 tuần": "TĂNG ↑ (+4.2%)",
+        "1 tháng": "ĐI NGANG → (+2.0%)",
+        "3 tháng": "ĐI NGANG → (+0.0%)",
+        "9 tháng": "ĐI NGANG → (-5.7%)"
       },
       "swings": {
         "swing_high": {
@@ -111,14 +111,15 @@
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 4,900đ",
       "candles": [
-        "Morning Star (Sao Mai)"
+        "Morning Star (Sao Mai)",
+        "Marubozu tăng"
       ]
     },
     "TTA": {
       "price": 10150.0,
       "chg_pct": 0.0,
       "rsi": 50.0,
-      "vol_ratio": 0.45,
+      "vol_ratio": 0.44,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -152,7 +153,7 @@
       "price": 5800.0,
       "chg_pct": 9.43,
       "rsi": 44.1,
-      "vol_ratio": 1.79,
+      "vol_ratio": 1.74,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -185,5 +186,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-16T13:46:20.549285+07:00"
+  "snapshot_time": "2026-12-16T13:51:25.327741+07:00"
 }
