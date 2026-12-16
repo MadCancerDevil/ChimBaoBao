@@ -38,14 +38,15 @@
     "SHN:CANDLE_Three Black ": "2026-12-04T10:50:56.155752+07:00",
     "TTA:CHART_CONV_DN": "2026-12-09T10:40:46.308088+07:00",
     "TTA:CHART_CONV_UP": "2026-12-09T14:21:21.584783+07:00",
-    "NRC:CANDLE_Bullish Engu": "2026-12-10T09:00:37.473438+07:00"
+    "NRC:CANDLE_Bullish Engu": "2026-12-10T09:00:37.473438+07:00",
+    "EVS:CANDLE_Morning Star": "2026-12-16T10:06:25.144308+07:00"
   },
   "snapshot": {
     "NRC": {
       "price": 3500.0,
       "chg_pct": 0.0,
       "rsi": 33.3,
-      "vol_ratio": 2.12,
+      "vol_ratio": 1.98,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -78,10 +79,10 @@
       ]
     },
     "EVS": {
-      "price": 4800.0,
-      "chg_pct": 4.35,
-      "rsi": 58.3,
-      "vol_ratio": 3.99,
+      "price": 4900.0,
+      "chg_pct": 6.52,
+      "rsi": 61.5,
+      "vol_ratio": 4.54,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -93,10 +94,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-2.0%)",
-        "3 tháng": "ĐI NGANG → (-4.0%)",
-        "9 tháng": "ĐI NGANG → (-9.4%)"
+        "1 tuần": "TĂNG ↑ (+2.1%)",
+        "1 tháng": "ĐI NGANG → (+0.0%)",
+        "3 tháng": "ĐI NGANG → (-2.0%)",
+        "9 tháng": "ĐI NGANG → (-7.5%)"
       },
       "swings": {
         "swing_high": {
@@ -110,7 +111,8 @@
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 4,900đ",
       "candles": [
-        "Morning Star (Sao Mai)"
+        "Morning Star (Sao Mai)",
+        "Marubozu tăng"
       ]
     },
     "TTA": {
@@ -150,10 +152,10 @@
       ]
     },
     "SHN": {
-      "price": 5700.0,
-      "chg_pct": 7.55,
-      "rsi": 42.4,
-      "vol_ratio": 1.47,
+      "price": 5800.0,
+      "chg_pct": 9.43,
+      "rsi": 44.1,
+      "vol_ratio": 1.7,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -165,10 +167,10 @@
         "target_high": 11960
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+18.8%)",
-        "1 tháng": "GIẢM ↓ (-14.9%)",
-        "3 tháng": "GIẢM ↓ (-17.4%)",
-        "9 tháng": "TĂNG ↑ (+50.0%)"
+        "1 tuần": "TĂNG ↑ (+20.8%)",
+        "1 tháng": "GIẢM ↓ (-13.4%)",
+        "3 tháng": "GIẢM ↓ (-15.9%)",
+        "9 tháng": "TĂNG ↑ (+52.6%)"
       },
       "swings": {
         "swing_high": {
@@ -186,5 +188,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-16T10:01:33.896907+07:00"
+  "snapshot_time": "2026-12-16T10:06:25.144800+07:00"
 }
