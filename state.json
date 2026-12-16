@@ -46,7 +46,7 @@
       "price": 3400.0,
       "chg_pct": -2.86,
       "rsi": 31.2,
-      "vol_ratio": 1.25,
+      "vol_ratio": 1.22,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -77,10 +77,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4900.0,
-      "chg_pct": 6.52,
-      "rsi": 61.5,
-      "vol_ratio": 2.81,
+      "price": 4800.0,
+      "chg_pct": 4.35,
+      "rsi": 58.3,
+      "vol_ratio": 2.92,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -92,10 +92,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+2.1%)",
-        "1 tháng": "ĐI NGANG → (+0.0%)",
-        "3 tháng": "ĐI NGANG → (-2.0%)",
-        "9 tháng": "ĐI NGANG → (-7.5%)"
+        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tháng": "ĐI NGANG → (-2.0%)",
+        "3 tháng": "ĐI NGANG → (-4.0%)",
+        "9 tháng": "ĐI NGANG → (-9.4%)"
       },
       "swings": {
         "swing_high": {
@@ -109,15 +109,14 @@
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 4,900đ",
       "candles": [
-        "Morning Star (Sao Mai)",
-        "Marubozu tăng"
+        "Morning Star (Sao Mai)"
       ]
     },
     "TTA": {
       "price": 10150.0,
       "chg_pct": 0.0,
       "rsi": 50.0,
-      "vol_ratio": 0.61,
+      "vol_ratio": 0.59,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -151,7 +150,7 @@
       "price": 5800.0,
       "chg_pct": 9.43,
       "rsi": 44.1,
-      "vol_ratio": 2.08,
+      "vol_ratio": 2.03,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -184,5 +183,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-16T11:26:21.896028+07:00"
+  "snapshot_time": "2026-12-16T11:31:21.881921+07:00"
 }
