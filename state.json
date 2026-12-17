@@ -43,25 +43,25 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3400.0,
-      "chg_pct": -2.86,
-      "rsi": 31.2,
-      "vol_ratio": 0.6,
+      "price": 3300.0,
+      "chg_pct": -5.71,
+      "rsi": 29.4,
+      "vol_ratio": 2.5,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 3400,
-        "buy_zone_high": 3502,
+        "buy_zone_low": 3200,
+        "buy_zone_high": 3296,
         "breakout_level": 5000,
-        "stoploss_level": 3247,
+        "stoploss_level": 3056,
         "target_low": 5750,
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-8.1%)",
-        "1 tháng": "GIẢM ↓ (-30.6%)",
-        "3 tháng": "GIẢM ↓ (-26.1%)",
-        "9 tháng": "GIẢM ↓ (-44.3%)"
+        "1 tuần": "GIẢM ↓ (-10.8%)",
+        "1 tháng": "GIẢM ↓ (-32.7%)",
+        "3 tháng": "GIẢM ↓ (-28.3%)",
+        "9 tháng": "GIẢM ↓ (-45.9%)"
       },
       "swings": {
         "swing_high": {
@@ -73,10 +73,8 @@
           "date": "2026-12-07"
         }
       },
-      "tracked_patterns": "2 đỉnh quanh 3,800đ, viền cổ 3,400đ",
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "tracked_patterns": "2 đỉnh quanh 3,800đ, viền cổ 3,200đ",
+      "candles": []
     },
     "EVS": {
       "price": 5000.0,
@@ -154,7 +152,7 @@
       "price": 5800.0,
       "chg_pct": 0.0,
       "rsi": 48.4,
-      "vol_ratio": 0.09,
+      "vol_ratio": 0.1,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -187,5 +185,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-17T09:31:21.937523+07:00"
+  "snapshot_time": "2026-12-17T09:36:15.854961+07:00"
 }
