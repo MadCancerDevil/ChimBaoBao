@@ -43,10 +43,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 2900.0,
-      "chg_pct": -9.38,
-      "rsi": 26.3,
-      "vol_ratio": 2.21,
+      "price": 3000.0,
+      "chg_pct": -6.25,
+      "rsi": 27.8,
+      "vol_ratio": 2.91,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -58,10 +58,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-23.7%)",
-        "1 tháng": "GIẢM ↓ (-39.6%)",
-        "3 tháng": "GIẢM ↓ (-37.0%)",
-        "9 tháng": "GIẢM ↓ (-50.8%)"
+        "1 tuần": "GIẢM ↓ (-21.1%)",
+        "1 tháng": "GIẢM ↓ (-37.5%)",
+        "3 tháng": "GIẢM ↓ (-34.8%)",
+        "9 tháng": "GIẢM ↓ (-49.2%)"
       },
       "swings": {
         "swing_high": {
@@ -74,13 +74,15 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 3,800đ, viền cổ 2,900đ",
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "EVS": {
-      "price": 5100.0,
-      "chg_pct": 2.0,
-      "rsi": 66.7,
-      "vol_ratio": 4.53,
+      "price": 5200.0,
+      "chg_pct": 1.96,
+      "rsi": 68.8,
+      "vol_ratio": 0.2,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -92,10 +94,10 @@
         "target_high": 8060
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+8.5%)",
-        "1 tháng": "TĂNG ↑ (+4.1%)",
-        "3 tháng": "ĐI NGANG → (-5.6%)",
-        "9 tháng": "ĐI NGANG → (-3.8%)"
+        "1 tuần": "TĂNG ↑ (+10.6%)",
+        "1 tháng": "TĂNG ↑ (+10.6%)",
+        "3 tháng": "ĐI NGANG → (-1.9%)",
+        "9 tháng": "ĐI NGANG → (+0.0%)"
       },
       "swings": {
         "swing_high": {
@@ -107,8 +109,10 @@
           "date": "2026-12-15"
         }
       },
-      "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,000đ",
-      "candles": []
+      "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ; hội tụ (nêm/tam giác dốc xuống) 4,497-4,685đ",
+      "candles": [
+        "Marubozu tăng"
+      ]
     },
     "TTA": {
       "price": 10200.0,
@@ -181,5 +185,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-18T09:01:29.390995+07:00"
+  "snapshot_time": "2026-12-18T09:06:23.891041+07:00"
 }
