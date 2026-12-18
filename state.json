@@ -43,10 +43,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3200.0,
-      "chg_pct": 0.0,
-      "rsi": 31.2,
-      "vol_ratio": 2.01,
+      "price": 3300.0,
+      "chg_pct": 3.12,
+      "rsi": 35.3,
+      "vol_ratio": 1.95,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -58,10 +58,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-15.8%)",
-        "1 tháng": "GIẢM ↓ (-33.3%)",
-        "3 tháng": "GIẢM ↓ (-30.4%)",
-        "9 tháng": "GIẢM ↓ (-45.8%)"
+        "1 tuần": "GIẢM ↓ (-13.2%)",
+        "1 tháng": "GIẢM ↓ (-31.2%)",
+        "3 tháng": "GIẢM ↓ (-28.3%)",
+        "9 tháng": "GIẢM ↓ (-44.1%)"
       },
       "swings": {
         "swing_high": {
@@ -80,7 +80,7 @@
       "price": 5100.0,
       "chg_pct": 0.0,
       "rsi": 66.7,
-      "vol_ratio": 0.34,
+      "vol_ratio": 0.33,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -116,7 +116,7 @@
       "price": 10200.0,
       "chg_pct": 0.0,
       "rsi": 60.0,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.19,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -147,10 +147,10 @@
       "candles": []
     },
     "SHN": {
-      "price": 5800.0,
-      "chg_pct": 3.57,
-      "rsi": 48.6,
-      "vol_ratio": 0.55,
+      "price": 6000.0,
+      "chg_pct": 7.14,
+      "rsi": 51.4,
+      "vol_ratio": 0.54,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -162,10 +162,10 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+1.8%)",
-        "1 tháng": "GIẢM ↓ (-6.5%)",
-        "3 tháng": "GIẢM ↓ (-19.4%)",
-        "9 tháng": "TĂNG ↑ (+52.6%)"
+        "1 tuần": "TĂNG ↑ (+5.3%)",
+        "1 tháng": "ĐI NGANG → (-3.2%)",
+        "3 tháng": "GIẢM ↓ (-16.7%)",
+        "9 tháng": "TĂNG ↑ (+57.9%)"
       },
       "swings": {
         "swing_high": {
@@ -178,8 +178,10 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Bullish Engulfing (Nhấn chìm tăng)"
+      ]
     }
   },
-  "snapshot_time": "2026-12-18T10:56:21.411171+07:00"
+  "snapshot_time": "2026-12-18T11:01:23.684072+07:00"
 }
