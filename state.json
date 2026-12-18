@@ -46,7 +46,7 @@
       "price": 3100.0,
       "chg_pct": -3.12,
       "rsi": 29.4,
-      "vol_ratio": 1.36,
+      "vol_ratio": 1.33,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -80,7 +80,7 @@
       "price": 5100.0,
       "chg_pct": 0.0,
       "rsi": 66.7,
-      "vol_ratio": 1.15,
+      "vol_ratio": 1.13,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -113,10 +113,10 @@
       ]
     },
     "TTA": {
-      "price": 10100.0,
-      "chg_pct": -0.98,
-      "rsi": 42.9,
-      "vol_ratio": 0.13,
+      "price": 10050.0,
+      "chg_pct": -1.47,
+      "rsi": 37.5,
+      "vol_ratio": 0.14,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -128,10 +128,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "ĐI NGANG → (-1.9%)",
-        "3 tháng": "GIẢM ↓ (-9.4%)",
-        "9 tháng": "ĐI NGANG → (-11.4%)"
+        "1 tuần": "ĐI NGANG → (-0.5%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
+        "3 tháng": "GIẢM ↓ (-9.9%)",
+        "9 tháng": "ĐI NGANG → (-11.8%)"
       },
       "swings": {
         "swing_high": {
@@ -144,15 +144,13 @@
         }
       },
       "tracked_patterns": "chữ nhật 23 phiên 9,450-10,450đ (nén 9.8%); 2 đáy quanh 10,000đ, viền cổ 10,200đ; hội tụ (nêm/tam giác dốc xuống) 9,807-10,047đ",
-      "candles": [
-        "Shooting Star (Sao Băng)"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 5700.0,
       "chg_pct": 1.79,
       "rsi": 47.1,
-      "vol_ratio": 1.19,
+      "vol_ratio": 1.18,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -183,5 +181,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-18T13:36:37.537885+07:00"
+  "snapshot_time": "2026-12-18T13:41:24.421741+07:00"
 }
