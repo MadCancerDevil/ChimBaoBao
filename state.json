@@ -46,7 +46,7 @@
       "price": 3000.0,
       "chg_pct": -6.25,
       "rsi": 27.8,
-      "vol_ratio": 3.79,
+      "vol_ratio": 3.81,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -151,10 +151,10 @@
       ]
     },
     "SHN": {
-      "price": 5600.0,
-      "chg_pct": 0.0,
-      "rsi": 45.5,
-      "vol_ratio": 0.38,
+      "price": 5500.0,
+      "chg_pct": -1.79,
+      "rsi": 44.1,
+      "vol_ratio": 0.39,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -166,10 +166,10 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-1.8%)",
-        "1 tháng": "GIẢM ↓ (-9.7%)",
-        "3 tháng": "GIẢM ↓ (-22.2%)",
-        "9 tháng": "TĂNG ↑ (+47.4%)"
+        "1 tuần": "GIẢM ↓ (-3.5%)",
+        "1 tháng": "GIẢM ↓ (-11.3%)",
+        "3 tháng": "GIẢM ↓ (-23.6%)",
+        "9 tháng": "TĂNG ↑ (+44.7%)"
       },
       "swings": {
         "swing_high": {
@@ -183,9 +183,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     }
   },
-  "snapshot_time": "2026-12-18T09:21:22.243967+07:00"
+  "snapshot_time": "2026-12-18T09:26:15.457143+07:00"
 }
