@@ -46,7 +46,7 @@
       "price": 3100.0,
       "chg_pct": 6.9,
       "rsi": 30.0,
-      "vol_ratio": 2.97,
+      "vol_ratio": 2.61,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -82,7 +82,7 @@
       "price": 5000.0,
       "chg_pct": -1.96,
       "rsi": 62.5,
-      "vol_ratio": 1.37,
+      "vol_ratio": 1.41,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -149,10 +149,10 @@
       "candles": []
     },
     "SHN": {
-      "price": 5400.0,
-      "chg_pct": -5.26,
-      "rsi": 41.7,
-      "vol_ratio": 0.21,
+      "price": 5500.0,
+      "chg_pct": -3.51,
+      "rsi": 42.9,
+      "vol_ratio": 0.41,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -164,10 +164,10 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-12.9%)",
-        "3 tháng": "GIẢM ↓ (-21.7%)",
-        "9 tháng": "TĂNG ↑ (+42.1%)"
+        "1 tuần": "ĐI NGANG → (+1.9%)",
+        "1 tháng": "GIẢM ↓ (-11.3%)",
+        "3 tháng": "GIẢM ↓ (-20.3%)",
+        "9 tháng": "TĂNG ↑ (+44.7%)"
       },
       "swings": {
         "swing_high": {
@@ -181,10 +181,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Bearish Engulfing (Nhấn chìm giảm)",
-        "Marubozu giảm"
+        "Bearish Engulfing (Nhấn chìm giảm)"
       ]
     }
   },
-  "snapshot_time": "2026-12-21T10:46:24.383115+07:00"
+  "snapshot_time": "2026-12-21T11:01:22.785442+07:00"
 }
