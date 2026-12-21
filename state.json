@@ -46,7 +46,7 @@
       "price": 3000.0,
       "chg_pct": 3.45,
       "rsi": 26.3,
-      "vol_ratio": 2.18,
+      "vol_ratio": 2.11,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -80,7 +80,7 @@
       "price": 4900.0,
       "chg_pct": -3.92,
       "rsi": 58.8,
-      "vol_ratio": 1.24,
+      "vol_ratio": 1.48,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -108,9 +108,7 @@
         }
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ; hội tụ (nêm/tam giác dốc xuống) 4,499-4,664đ",
-      "candles": [
-        "Shooting Star (Sao Băng)"
-      ]
+      "candles": []
     },
     "TTA": {
       "price": 10000.0,
@@ -147,10 +145,10 @@
       "candles": []
     },
     "SHN": {
-      "price": 5400.0,
-      "chg_pct": -5.26,
-      "rsi": 41.7,
-      "vol_ratio": 0.74,
+      "price": 5300.0,
+      "chg_pct": -7.02,
+      "rsi": 40.5,
+      "vol_ratio": 0.93,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -162,10 +160,10 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-12.9%)",
-        "3 tháng": "GIẢM ↓ (-21.7%)",
-        "9 tháng": "TĂNG ↑ (+42.1%)"
+        "1 tuần": "ĐI NGANG → (-1.9%)",
+        "1 tháng": "GIẢM ↓ (-14.5%)",
+        "3 tháng": "GIẢM ↓ (-23.2%)",
+        "9 tháng": "TĂNG ↑ (+39.5%)"
       },
       "swings": {
         "swing_high": {
@@ -184,5 +182,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-21T13:01:20.579486+07:00"
+  "snapshot_time": "2026-12-21T13:06:40.788047+07:00"
 }
