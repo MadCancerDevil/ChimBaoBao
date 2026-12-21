@@ -17,7 +17,7 @@
     "EVS:MACD_CROSS": "2026-12-07T18:02:00.351540+07:00",
     "TTA:BUY_ZONE": "2026-12-08T09:45:49.210453+07:00",
     "SHN:CANDLE_Morning Star": "2026-09-30T13:25:56.543895+07:00",
-    "NRC:CANDLE_Marubozu giả": "2026-12-17T13:01:21.391123+07:00",
+    "NRC:CANDLE_Marubozu giả": "2026-12-21T09:31:17.185085+07:00",
     "TTA:CANDLE_Marubozu tăn": "2026-12-09T10:45:47.155142+07:00",
     "EVS:VOL_SPIKE": "2026-12-18T09:01:28.831597+07:00",
     "EVS:CANDLE_Three White ": "2026-10-06T14:31:38.131961+07:00",
@@ -46,7 +46,7 @@
       "price": 2800.0,
       "chg_pct": -3.45,
       "rsi": 21.1,
-      "vol_ratio": 0.43,
+      "vol_ratio": 2.65,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,37 +79,37 @@
       ]
     },
     "EVS": {
-      "price": 5100.0,
-      "chg_pct": 0.0,
-      "rsi": 66.7,
-      "vol_ratio": 1.06,
+      "price": 5000.0,
+      "chg_pct": -1.96,
+      "rsi": 62.5,
+      "vol_ratio": 0.14,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
         "buy_zone_low": 4400,
         "buy_zone_high": 4532,
-        "breakout_level": 6200,
+        "breakout_level": 6100,
         "stoploss_level": 4202,
-        "target_low": 7130,
-        "target_high": 8060
+        "target_low": 7015,
+        "target_high": 7930
       },
       "trends": {
-        "1 tuần": "TĂNG ↑ (+8.5%)",
-        "1 tháng": "TĂNG ↑ (+8.5%)",
-        "3 tháng": "ĐI NGANG → (-3.8%)",
-        "9 tháng": "ĐI NGANG → (-1.9%)"
+        "1 tuần": "TĂNG ↑ (+8.7%)",
+        "1 tháng": "TĂNG ↑ (+4.2%)",
+        "3 tháng": "GIẢM ↓ (-9.1%)",
+        "9 tháng": "ĐI NGANG → (-3.8%)"
       },
       "swings": {
         "swing_high": {
-          "price": 4900.0,
-          "date": "2026-12-08"
+          "price": 5400.0,
+          "date": "2026-12-17"
         },
         "swing_low": {
           "price": 4500.0,
           "date": "2026-12-15"
         }
       },
-      "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ; hội tụ (nêm/tam giác dốc xuống) 4,497-4,685đ",
+      "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ; hội tụ (nêm/tam giác dốc xuống) 4,499-4,664đ",
       "candles": [
         "Doji"
       ]
@@ -117,8 +117,8 @@
     "TTA": {
       "price": 10200.0,
       "chg_pct": 0.0,
-      "rsi": 60.0,
-      "vol_ratio": 0.19,
+      "rsi": 75.0,
+      "vol_ratio": 0.01,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -131,9 +131,9 @@
       },
       "trends": {
         "1 tuần": "ĐI NGANG → (+1.0%)",
-        "1 tháng": "ĐI NGANG → (-1.0%)",
-        "3 tháng": "GIẢM ↓ (-8.5%)",
-        "9 tháng": "ĐI NGANG → (-10.5%)"
+        "1 tháng": "ĐI NGANG → (-0.5%)",
+        "3 tháng": "ĐI NGANG → (-7.7%)",
+        "9 tháng": "ĐI NGANG → (-13.6%)"
       },
       "swings": {
         "swing_high": {
@@ -145,14 +145,16 @@
           "date": "2026-12-15"
         }
       },
-      "tracked_patterns": "chữ nhật 23 phiên 9,450-10,450đ (nén 9.8%); 2 đáy quanh 10,000đ, viền cổ 10,200đ; hội tụ (nêm/tam giác dốc xuống) 9,807-10,047đ",
-      "candles": []
+      "tracked_patterns": "chữ nhật 24 phiên 9,450-10,450đ (nén 9.8%); 2 đáy quanh 10,000đ, viền cổ 10,250đ; hội tụ (nêm/tam giác dốc xuống) 9,805-10,028đ",
+      "candles": [
+        "Marubozu tăng"
+      ]
     },
     "SHN": {
       "price": 5700.0,
-      "chg_pct": 1.79,
-      "rsi": 47.1,
-      "vol_ratio": 1.17,
+      "chg_pct": 0.0,
+      "rsi": 45.5,
+      "vol_ratio": 0.03,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -164,9 +166,9 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
+        "1 tuần": "TĂNG ↑ (+5.6%)",
         "1 tháng": "GIẢM ↓ (-8.1%)",
-        "3 tháng": "GIẢM ↓ (-20.8%)",
+        "3 tháng": "GIẢM ↓ (-17.4%)",
         "9 tháng": "TĂNG ↑ (+50.0%)"
       },
       "swings": {
@@ -180,8 +182,10 @@
         }
       },
       "tracked_patterns": null,
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     }
   },
-  "snapshot_time": "2026-12-21T09:16:20.148866+07:00"
+  "snapshot_time": "2026-12-21T09:31:17.185392+07:00"
 }
