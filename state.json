@@ -46,7 +46,7 @@
       "price": 2900.0,
       "chg_pct": -3.33,
       "rsi": 25.0,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.34,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -77,10 +77,10 @@
       "candles": []
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": 0.0,
-      "rsi": 52.6,
-      "vol_ratio": 0.83,
+      "price": 4500.0,
+      "chg_pct": -2.17,
+      "rsi": 50.0,
+      "vol_ratio": 0.85,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -92,10 +92,10 @@
         "target_high": 7800
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-4.2%)",
-        "3 tháng": "GIẢM ↓ (-16.4%)",
-        "9 tháng": "ĐI NGANG → (-6.1%)"
+        "1 tuần": "GIẢM ↓ (-2.2%)",
+        "1 tháng": "GIẢM ↓ (-6.2%)",
+        "3 tháng": "GIẢM ↓ (-18.2%)",
+        "9 tháng": "ĐI NGANG → (-8.2%)"
       },
       "swings": {
         "swing_high": {
@@ -108,15 +108,13 @@
         }
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ",
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "TTA": {
       "price": 10050.0,
       "chg_pct": -0.5,
       "rsi": 42.9,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.14,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -149,10 +147,10 @@
       ]
     },
     "SHN": {
-      "price": 5300.0,
-      "chg_pct": 0.0,
-      "rsi": 44.1,
-      "vol_ratio": 0.49,
+      "price": 5200.0,
+      "chg_pct": -1.89,
+      "rsi": 42.9,
+      "vol_ratio": 0.53,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -164,10 +162,10 @@
         "target_high": 11440
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-14.5%)",
-        "3 tháng": "GIẢM ↓ (-22.1%)",
-        "9 tháng": "TĂNG ↑ (+39.5%)"
+        "1 tuần": "ĐI NGANG → (-1.9%)",
+        "1 tháng": "GIẢM ↓ (-16.1%)",
+        "3 tháng": "GIẢM ↓ (-23.5%)",
+        "9 tháng": "TĂNG ↑ (+36.8%)"
       },
       "swings": {
         "swing_high": {
@@ -181,9 +179,9 @@
       },
       "tracked_patterns": null,
       "candles": [
-        "Doji"
+        "Marubozu giảm"
       ]
     }
   },
-  "snapshot_time": "2026-12-22T12:56:21.665670+07:00"
+  "snapshot_time": "2026-12-22T13:06:23.202212+07:00"
 }
