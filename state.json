@@ -43,10 +43,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 2900.0,
-      "chg_pct": -3.33,
-      "rsi": 25.0,
-      "vol_ratio": 0.23,
+      "price": 3000.0,
+      "chg_pct": 0.0,
+      "rsi": 26.3,
+      "vol_ratio": 0.22,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -58,10 +58,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-17.1%)",
-        "1 tháng": "GIẢM ↓ (-31.0%)",
-        "3 tháng": "GIẢM ↓ (-40.8%)",
-        "9 tháng": "GIẢM ↓ (-50.0%)"
+        "1 tuần": "GIẢM ↓ (-14.3%)",
+        "1 tháng": "GIẢM ↓ (-28.6%)",
+        "3 tháng": "GIẢM ↓ (-38.8%)",
+        "9 tháng": "GIẢM ↓ (-48.3%)"
       },
       "swings": {
         "swing_high": {
@@ -74,13 +74,15 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 3,800đ, viền cổ 2,800đ",
-      "candles": []
+      "candles": [
+        "Doji"
+      ]
     },
     "EVS": {
-      "price": 4600.0,
-      "chg_pct": 0.0,
-      "rsi": 52.6,
-      "vol_ratio": 0.92,
+      "price": 4700.0,
+      "chg_pct": 2.17,
+      "rsi": 55.0,
+      "vol_ratio": 0.89,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -92,10 +94,10 @@
         "target_high": 7800
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (+0.0%)",
-        "1 tháng": "GIẢM ↓ (-4.2%)",
-        "3 tháng": "GIẢM ↓ (-16.4%)",
-        "9 tháng": "ĐI NGANG → (-6.1%)"
+        "1 tuần": "TĂNG ↑ (+2.2%)",
+        "1 tháng": "ĐI NGANG → (-2.1%)",
+        "3 tháng": "GIẢM ↓ (-14.5%)",
+        "9 tháng": "ĐI NGANG → (-4.1%)"
       },
       "swings": {
         "swing_high": {
@@ -108,9 +110,7 @@
         }
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ",
-      "candles": [
-        "Doji"
-      ]
+      "candles": []
     },
     "TTA": {
       "price": 10050.0,
@@ -152,7 +152,7 @@
       "price": 5300.0,
       "chg_pct": 0.0,
       "rsi": 44.1,
-      "vol_ratio": 0.65,
+      "vol_ratio": 0.63,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -185,5 +185,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-22T10:51:24.400833+07:00"
+  "snapshot_time": "2026-12-22T10:56:26.442674+07:00"
 }
