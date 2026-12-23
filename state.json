@@ -43,10 +43,10 @@
   },
   "snapshot": {
     "NRC": {
-      "price": 3000.0,
-      "chg_pct": 0.0,
-      "rsi": 29.4,
-      "vol_ratio": 0.11,
+      "price": 2900.0,
+      "chg_pct": -3.33,
+      "rsi": 27.8,
+      "vol_ratio": 0.12,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -58,10 +58,10 @@
         "target_high": 6500
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-14.3%)",
-        "1 tháng": "GIẢM ↓ (-28.6%)",
-        "3 tháng": "GIẢM ↓ (-37.5%)",
-        "9 tháng": "GIẢM ↓ (-49.2%)"
+        "1 tuần": "GIẢM ↓ (-17.1%)",
+        "1 tháng": "GIẢM ↓ (-31.0%)",
+        "3 tháng": "GIẢM ↓ (-39.6%)",
+        "9 tháng": "GIẢM ↓ (-50.8%)"
       },
       "swings": {
         "swing_high": {
@@ -75,7 +75,7 @@
       },
       "tracked_patterns": "2 đỉnh quanh 3,800đ, viền cổ 2,800đ",
       "candles": [
-        "Marubozu tăng"
+        "Doji"
       ]
     },
     "EVS": {
@@ -116,7 +116,7 @@
       "price": 10100.0,
       "chg_pct": 0.0,
       "rsi": 50.0,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.0,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -129,9 +129,9 @@
       },
       "trends": {
         "1 tuần": "ĐI NGANG → (-0.5%)",
-        "1 tháng": "ĐI NGANG → (-1.9%)",
+        "1 tháng": "ĐI NGANG → (-2.4%)",
         "3 tháng": "GIẢM ↓ (-8.2%)",
-        "9 tháng": "ĐI NGANG → (-12.6%)"
+        "9 tháng": "ĐI NGANG → (-12.9%)"
       },
       "swings": {
         "swing_high": {
@@ -140,11 +140,13 @@
         },
         "swing_low": {
           "price": 10000.0,
-          "date": "2026-12-15"
+          "date": "2026-12-21"
         }
       },
-      "tracked_patterns": "chữ nhật 25 phiên 9,450-10,450đ (nén 9.8%); 2 đáy quanh 10,000đ, viền cổ 10,250đ; hội tụ (nêm/tam giác dốc xuống) 9,803-10,009đ",
-      "candles": []
+      "tracked_patterns": "chữ nhật 26 phiên 9,450-10,450đ (nén 9.8%); 3 đỉnh quanh 10,250đ, viền cổ 9,450đ",
+      "candles": [
+        "Doji"
+      ]
     },
     "SHN": {
       "price": 5100.0,
@@ -181,5 +183,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-23T09:11:25.370961+07:00"
+  "snapshot_time": "2026-12-23T09:16:25.879078+07:00"
 }
