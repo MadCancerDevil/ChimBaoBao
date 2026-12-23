@@ -150,23 +150,23 @@
     },
     "SHN": {
       "price": 5100.0,
-      "chg_pct": -3.77,
-      "rsi": 41.7,
-      "vol_ratio": 1.32,
+      "chg_pct": 0.0,
+      "rsi": 45.5,
+      "vol_ratio": 0.02,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
         "buy_zone_low": 4600,
         "buy_zone_high": 4738,
-        "breakout_level": 8800,
+        "breakout_level": 8500,
         "stoploss_level": 4393,
-        "target_low": 10120,
-        "target_high": 11440
+        "target_low": 9775,
+        "target_high": 11050
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-3.8%)",
-        "1 tháng": "GIẢM ↓ (-17.7%)",
-        "3 tháng": "GIẢM ↓ (-25.0%)",
+        "1 tuần": "GIẢM ↓ (-12.1%)",
+        "1 tháng": "GIẢM ↓ (-20.3%)",
+        "3 tháng": "GIẢM ↓ (-31.1%)",
         "9 tháng": "TĂNG ↑ (+34.2%)"
       },
       "swings": {
@@ -179,9 +179,11 @@
           "date": "2026-12-15"
         }
       },
-      "tracked_patterns": null,
-      "candles": []
+      "tracked_patterns": "2 đỉnh quanh 6,000đ, viền cổ 4,900đ",
+      "candles": [
+        "Doji"
+      ]
     }
   },
-  "snapshot_time": "2026-12-23T09:26:25.279078+07:00"
+  "snapshot_time": "2026-12-23T09:31:18.457254+07:00"
 }
