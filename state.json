@@ -111,10 +111,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 9960.0,
-      "chg_pct": -1.39,
-      "rsi": 34.1,
-      "vol_ratio": 0.46,
+      "price": 9980.0,
+      "chg_pct": -1.19,
+      "rsi": 35.7,
+      "vol_ratio": 0.45,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -126,10 +126,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-2.4%)",
-        "1 tháng": "ĐI NGANG → (-2.4%)",
-        "3 tháng": "GIẢM ↓ (-8.6%)",
-        "9 tháng": "GIẢM ↓ (-19.7%)"
+        "1 tuần": "GIẢM ↓ (-2.2%)",
+        "1 tháng": "ĐI NGANG → (-2.2%)",
+        "3 tháng": "GIẢM ↓ (-8.4%)",
+        "9 tháng": "GIẢM ↓ (-19.5%)"
       },
       "swings": {
         "swing_high": {
@@ -142,9 +142,7 @@
         }
       },
       "tracked_patterns": "chữ nhật 27 phiên 9,450-10,450đ (nén 9.8%); 3 đỉnh quanh 10,250đ, viền cổ 9,450đ",
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 5100.0,
@@ -183,5 +181,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-24T13:46:19.993531+07:00"
+  "snapshot_time": "2026-12-24T13:51:26.670236+07:00"
 }
