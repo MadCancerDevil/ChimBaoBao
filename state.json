@@ -111,10 +111,10 @@
       "candles": []
     },
     "TTA": {
-      "price": 10000.0,
-      "chg_pct": 0.1,
-      "rsi": 38.1,
-      "vol_ratio": 0.23,
+      "price": 9960.0,
+      "chg_pct": -0.3,
+      "rsi": 34.1,
+      "vol_ratio": 0.26,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -126,10 +126,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-2.0%)",
-        "1 tháng": "ĐI NGANG → (-1.5%)",
-        "3 tháng": "GIẢM ↓ (-8.3%)",
-        "9 tháng": "GIẢM ↓ (-18.4%)"
+        "1 tuần": "GIẢM ↓ (-2.4%)",
+        "1 tháng": "ĐI NGANG → (-1.9%)",
+        "3 tháng": "GIẢM ↓ (-8.6%)",
+        "9 tháng": "GIẢM ↓ (-18.7%)"
       },
       "swings": {
         "swing_high": {
@@ -142,9 +142,7 @@
         }
       },
       "tracked_patterns": "chữ nhật 28 phiên 9,450-10,450đ (nén 9.8%); 3 đỉnh quanh 10,250đ, viền cổ 9,450đ",
-      "candles": [
-        "Hammer (Búa)"
-      ]
+      "candles": []
     },
     "SHN": {
       "price": 5100.0,
@@ -183,5 +181,5 @@
       ]
     }
   },
-  "snapshot_time": "2026-12-25T10:41:22.269124+07:00"
+  "snapshot_time": "2026-12-25T10:51:22.159153+07:00"
 }
