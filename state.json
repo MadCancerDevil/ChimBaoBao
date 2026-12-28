@@ -46,7 +46,7 @@
       "price": 2900.0,
       "chg_pct": -3.33,
       "rsi": 23.5,
-      "vol_ratio": 0.69,
+      "vol_ratio": 0.81,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -82,7 +82,7 @@
       "price": 4500.0,
       "chg_pct": -2.17,
       "rsi": 47.4,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.46,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -106,7 +106,7 @@
         },
         "swing_low": {
           "price": 4500.0,
-          "date": "2026-12-22"
+          "date": "2026-12-15"
         }
       },
       "tracked_patterns": "3 đáy quanh 4,500đ, viền cổ 5,400đ",
@@ -118,7 +118,7 @@
       "price": 9900.0,
       "chg_pct": -0.9,
       "rsi": 30.0,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.38,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -154,7 +154,7 @@
       "price": 4760.0,
       "chg_pct": -6.67,
       "rsi": 42.4,
-      "vol_ratio": 0.77,
+      "vol_ratio": 0.75,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -185,5 +185,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-28T13:16:06.005740+07:00"
+  "snapshot_time": "2026-12-28T13:21:02.982632+07:00"
 }
