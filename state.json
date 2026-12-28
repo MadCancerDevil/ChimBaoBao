@@ -46,7 +46,7 @@
       "price": 2920.0,
       "chg_pct": -2.67,
       "rsi": 23.8,
-      "vol_ratio": 0.19,
+      "vol_ratio": 0.35,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -82,7 +82,7 @@
       "price": 4520.0,
       "chg_pct": -1.74,
       "rsi": 47.9,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.17,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -149,10 +149,10 @@
       ]
     },
     "SHN": {
-      "price": 4750.0,
-      "chg_pct": -6.86,
-      "rsi": 42.3,
-      "vol_ratio": 0.55,
+      "price": 5010.0,
+      "chg_pct": -1.76,
+      "rsi": 45.6,
+      "vol_ratio": 0.66,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -164,10 +164,10 @@
         "target_high": 11050
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-15.2%)",
-        "1 tháng": "GIẢM ↓ (-24.6%)",
-        "3 tháng": "GIẢM ↓ (-39.1%)",
-        "9 tháng": "TĂNG ↑ (+25.0%)"
+        "1 tuần": "GIẢM ↓ (-10.5%)",
+        "1 tháng": "GIẢM ↓ (-20.5%)",
+        "3 tháng": "GIẢM ↓ (-35.8%)",
+        "9 tháng": "TĂNG ↑ (+31.8%)"
       },
       "swings": {
         "swing_high": {
@@ -180,10 +180,8 @@
         }
       },
       "tracked_patterns": "2 đỉnh quanh 6,000đ, viền cổ 4,750đ",
-      "candles": [
-        "Marubozu giảm"
-      ]
+      "candles": []
     }
   },
-  "snapshot_time": "2026-12-28T09:26:02.444649+07:00"
+  "snapshot_time": "2026-12-28T09:31:02.976509+07:00"
 }
