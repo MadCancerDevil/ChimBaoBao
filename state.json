@@ -46,7 +46,7 @@
       "price": 2790.0,
       "chg_pct": -7.0,
       "rsi": 22.1,
-      "vol_ratio": 0.71,
+      "vol_ratio": 0.72,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -79,25 +79,25 @@
       ]
     },
     "EVS": {
-      "price": 4310.0,
-      "chg_pct": -6.3,
-      "rsi": 43.1,
-      "vol_ratio": 0.66,
+      "price": 4290.0,
+      "chg_pct": -6.74,
+      "rsi": 42.7,
+      "vol_ratio": 0.79,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
-        "buy_zone_low": 4310,
-        "buy_zone_high": 4439,
+        "buy_zone_low": 4290,
+        "buy_zone_high": 4419,
         "breakout_level": 5700,
-        "stoploss_level": 4116,
+        "stoploss_level": 4097,
         "target_low": 6555,
         "target_high": 7410
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-15.5%)",
-        "1 tháng": "GIẢM ↓ (-8.3%)",
-        "3 tháng": "GIẢM ↓ (-18.7%)",
-        "9 tháng": "GIẢM ↓ (-15.5%)"
+        "1 tuần": "GIẢM ↓ (-15.9%)",
+        "1 tháng": "GIẢM ↓ (-8.7%)",
+        "3 tháng": "GIẢM ↓ (-19.1%)",
+        "9 tháng": "GIẢM ↓ (-15.9%)"
       },
       "swings": {
         "swing_high": {
@@ -115,10 +115,10 @@
       ]
     },
     "TTA": {
-      "price": 9900.0,
-      "chg_pct": -0.9,
-      "rsi": 30.0,
-      "vol_ratio": 0.3,
+      "price": 9750.0,
+      "chg_pct": -2.4,
+      "rsi": 23.1,
+      "vol_ratio": 0.32,
       "ma_ok": false,
       "macd_ok": false,
       "levels": {
@@ -130,10 +130,10 @@
         "target_high": 14105
       },
       "trends": {
-        "1 tuần": "ĐI NGANG → (-2.0%)",
-        "1 tháng": "ĐI NGANG → (-2.5%)",
-        "3 tháng": "GIẢM ↓ (-8.3%)",
-        "9 tháng": "GIẢM ↓ (-20.2%)"
+        "1 tuần": "GIẢM ↓ (-3.5%)",
+        "1 tháng": "ĐI NGANG → (-3.9%)",
+        "3 tháng": "GIẢM ↓ (-9.7%)",
+        "9 tháng": "GIẢM ↓ (-21.4%)"
       },
       "swings": {
         "swing_high": {
@@ -146,15 +146,13 @@
         }
       },
       "tracked_patterns": "chữ nhật 29 phiên 9,450-10,450đ (nén 9.8%); 3 đỉnh quanh 10,250đ, viền cổ 9,450đ",
-      "candles": [
-        "Hammer (Búa)"
-      ]
+      "candles": []
     },
     "SHN": {
-      "price": 4770.0,
-      "chg_pct": -6.47,
-      "rsi": 42.5,
-      "vol_ratio": 0.9,
+      "price": 4750.0,
+      "chg_pct": -6.86,
+      "rsi": 42.3,
+      "vol_ratio": 1.16,
       "ma_ok": false,
       "macd_ok": true,
       "levels": {
@@ -166,10 +164,10 @@
         "target_high": 11050
       },
       "trends": {
-        "1 tuần": "GIẢM ↓ (-14.8%)",
-        "1 tháng": "GIẢM ↓ (-24.3%)",
-        "3 tháng": "GIẢM ↓ (-38.8%)",
-        "9 tháng": "TĂNG ↑ (+25.5%)"
+        "1 tuần": "GIẢM ↓ (-15.2%)",
+        "1 tháng": "GIẢM ↓ (-24.6%)",
+        "3 tháng": "GIẢM ↓ (-39.1%)",
+        "9 tháng": "TĂNG ↑ (+25.0%)"
       },
       "swings": {
         "swing_high": {
@@ -185,5 +183,5 @@
       "candles": []
     }
   },
-  "snapshot_time": "2026-12-28T14:06:17.973058+07:00"
+  "snapshot_time": "2026-12-28T14:11:00.730482+07:00"
 }
